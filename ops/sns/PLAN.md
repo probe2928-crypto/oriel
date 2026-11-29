@@ -56,11 +56,30 @@
 ## 다음 주
 (오성장이 채울 칸. 비어 있으면 요일별 기본 주제를 따른다.)
 
+### 2026-11-30(월) ~ 12/6(일) — 오성장 11/30 작성 · 숫자는 [metrics.md](metrics.md)
+
+**0순위(세준 확인 필요):** 인스타 @orielfoundation 이 비공개 계정이라 팔로워 0, 게시물 7개가 바깥에 안 보인다. 공개 전환 전까지 아래 게시물은 '쌓아 두기'일 뿐 성장 실험이 아니다. 계정 설정 변경은 오하늘·오성장 권한 밖 → 세준이 직접. 링크드인은 팔로워 1 — 세준 1촌 '팔로우 초대'도 세준 몫.
+
+**지난 실험 평가 (GivingTuesday 카운트다운 '숫자 하나·방법 하나·링크 하나' vs 소개형):** 판정 불가. 인스타 비공개로 노출이 사실상 없었고, UTM별 클릭을 볼 수단이 없다(Savri는 전체 속성이라 /oriel/ 7방문만 확인). 배운 것: 실험 전에 '보이는 계정'과 '세는 도구'부터.
+
+**이번 주 실험 (변수 하나: 캐러셀 마지막 장 CTA):** 월 캐러셀 = 기존 CTA("신청서는 1분 · 프로필 링크") / 금 캐러셀 = 팔로우 CTA만("팔로우하면 날짜가 정해지는 날 가장 먼저 보여요"). 장 수(5장)·4:5·게시 시각 19:13·해시태그 수(5개)는 똑같이. 지표: 게시 후 48시간 인스타 팔로워 증가·저장 수(공개 전환 뒤에만 유효, 비공개면 '판정 불가'로 기록).
+
+공통: 채널 인스타(Chrome @orielfoundation)+페북(+월·수·금 링크드인). 텔레그램 중단. 링크 `https://orielfoundation.org/volunteer/?utm_source=<채널>&utm_medium=social&utm_campaign=<날짜-주제>#apply`. 문구는 사이트 /volunteer/·/about/ 문장에서만, 숫자·사례·일정 새로 만들지 않음. 아이 얼굴·이름 금지, 브랜드 카드(복숭아 #E9CFBB·검정 #161514). 해시태그 5개(nptechforgood: 구체적인 3~5개): #volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사.
+
+| 요일 | 주제(요일별 기본) | 형식 | 첫 장 훅 | CTA | UTM |
+|---|---|---|---|---|---|
+| 월 11/30 19:13 | 아이들·교육: "봉사자는 교실에서 뭘 하나요?" — 현지 선생님 옆에서 읽기·영어 시간 돕기, 급식 함께, 교실 정리·작은 수리(사이트 /volunteer/ 'What volunteers do'). GivingTuesday 전날 저녁이므로 마지막 장에 "내일은 돈 말고 시간" 한 줄 | 캐러셀 5장(1 훅 → 2~4 한 장에 활동 하나 → 5 CTA) | "주인공은 선생님이에요. 우리는 옆자리." / small: The teacher leads. We help. | 기존: "신청서는 1분 · 프로필 링크" | 20261130-classroom |
+| 수 12/2 19:13 | 재단 준비 과정: "왜 아직 기부를 받지 않나요?" — 설립 준비 중, 열리면 모든 기부·지급을 공개 장부에(사이트 'Every gift in view'). GivingTuesday 다음 날 정리 | 단일 카드(인스타·페북) + 링크드인 텍스트 글(첫 줄 훅, 3문단, 링크 1개) | "기부 버튼이 없는 재단입니다. 아직은." / small: No donate button. Not yet. | "설립 소식 먼저 받기 → /follow/" | 20261202-no-donate-yet |
+| 금 12/4 19:13 | 봉사·선교: "봉사가 바꾼 생각 3가지" — 꾸준한 작은 도움 / 현지 공동체가 앞장 / 모든 나눔은 보이게(사이트 /about/ 'What we hold'). 세준(Scott) 경력은 사이트 문장 그대로만, 크립토 언급 금지 | 캐러셀 5장(1 훅 → 2~4 생각 하나씩 → 5 CTA) | "봉사를 다녀오고 바뀐 생각 세 가지." / small: Three things volunteering changed. | **실험: 팔로우 CTA만** "팔로우하면 날짜가 정해지는 날 가장 먼저 보여요" (링크 없음) | 20261204-three-lessons |
+
+아침(08:23) 카드·12/1 당일 캠페인은 기존 '오늘 회의 결정'·회의 기록을 따른다. 오하늘은 게시 직후 posted.md에 행 추가, 다음 일요일 전까지 각 게시물 좋아요·댓글·저장을 '직접 본 숫자'로 채운다.
+
 ## 요일별 기본 주제 (저녁 19:13 메인)
 월 아이들·교육 / 화 파트너·현지 단체 / 수 재단 준비 과정 / 목 봉사자 안내 / 금 봉사·선교 / 토 참여형 / 일 한 주 돌아보기
 12/1(화) GivingTuesday: 아침 캠페인 별도, 저녁은 텔레그램 감사 한 줄만.
 
 ## 배운 점
+- 2026-11-30 이번 주 배운 점(오성장 주간): ① 비공개 계정은 비팔로워에게 게시물·릴스·스토리가 안 보여 탐색·릴스 발견이 막힌다 → 공개 전환이 첫 성장 조건, 전문가 계정이면 인사이트로 도달·저장 확인 가능([BIGVU 개인정보 설정 글](https://bigvu.tv/blog/instagram-privacy-settings-explained-use-grow-following/), [nptechforgood 10가지](https://www.nptechforgood.com/101-best-practices/10-instagram-best-practices-for-nonprofits/)). ② 비영리 인스타는 주 2~4회 꾸준히, 캐러셀 참여율이 단일 사진·릴스보다 높고, 해시태그는 구체적인 3~5개(같은 nptechforgood 글, Rival IQ·Socialinsider 인용) → 해시태그 7개를 5개로 줄임. ③ 큰 재단도 캠페인은 '약속 한 줄' 게시물+태그 1개+링크 1개로 단순하게(Room to Read [#MakeRoomtoRead 2026 툴킷](https://www.roomtoread.org/media/cqoplpxp/make_room_to_read_2026_social_toolkit_final.pdf) "Who's joining me?"), 링크드인 첫 팔로워는 1촌 초대·이메일 서명·사이트 팔로우 버튼·직원 공유로([LinkedIn for Nonprofits](https://nonprofit.linkedin.com/resource-hub/grow/utilize-your-network)). 문구·사진은 베끼지 않음.
 - 2026-11-24 pm: 캐러셀 5장 = 1장 '질문/한 문장' 훅 → 기준 3장(카드당 한 가지) → 마지막 장 현재 상태+CTA. '저장해 두세요'형 체크리스트가 저장 수를 끈다(Metricool·Sprout 캐러셀 가이드, Compassion 교회 파트너 선정 글 참고 — 문구·사진은 베끼지 않음). 캡션 첫 줄 125자 안 훅, 해시태그 6~8개.
 - 2026-11-25 회의: GivingTuesday 카운트다운은 '숫자 하나·방법 하나·링크 하나'(Givebutter 가이드). 숫자는 출처 확인된 것만, 겹치는 집계를 '나머지 절반'처럼 쓰지 말 것.
 - 2026-11-27 회의: 참여 문턱은 '약속 한 줄'(댓글·스토리 질문·텔레그램 투표)로 낮춘다(Room to Read pledge 형식). 큰 재단 GivingTuesday 목록은 전부 돈 → 우리 목록은 전부 돈 아닌 방법으로 대비. 아이 대신 어른(교사·현장 봉사자)을 주인공으로(Yellow Boat). 약속 답은 이름 없이 건수만.
