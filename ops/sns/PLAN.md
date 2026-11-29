@@ -13,7 +13,8 @@
 
 채널: 인스타 + 페북 + **링크드인(월)**. 텔레그램 중단, X 계정 없음.
 근거 문서(새 규칙 만들지 말 것): 칼럼 1호 원칙 3·4번 — content/columns/2026-10-27-how-we-will-visit.md
-링크(UTM): `https://orielfoundation.org/columns/2026-10-27-how-we-will-visit/?utm_source=<instagram|facebook|linkedin>&utm_medium=social&utm_campaign=20261130-child-story-rules` (한국어 글은 `/ko/columns/…`)
+링크(UTM): 인스타 프로필 링크·CTA는 실험 조건대로 신청 페이지 `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261130-child-story-rules#apply`. 페북·링크드인은 원칙 전문 칼럼 `https://orielfoundation.org/columns/2026-10-27-how-we-will-visit/?utm_source=<facebook|linkedin>&utm_medium=social&utm_campaign=20261130-child-story-rules` (한국어 글은 `/ko/columns/…`)
+> 오성장 주간 계획 표의 월요일 주제(‘봉사자는 교실에서 뭘 하나요?’)는 이 회의 결정으로 대체 — 11/26 Q&A와 겹쳐서. 실험 조건(5장·4:5·19:13·해시태그 5개·기존 CTA)은 그대로 지킴. 교실 주제는 다음 회의 후보. 인스타는 아직 비공개 → 이 게시물도 ‘쌓아 두기’로 기록.
 이미지 공통: 실제 사진 없음 → 브랜드 카드(복숭아 #E9CFBB 바탕, 검정 #161514 Familjen Grotesk 굵은 글씨, 오른쪽 아래 작은 오리엘 창 아이콘·'oriel'). **아이 사진·실루엣·그림 모두 금지** — 글자와 단순 아이콘(🪟, 자물쇠·손 모양 선 아이콘 정도)만.
 
 **인스타 캐러셀 (4:5, 1080×1350, 5장)**
@@ -21,9 +22,9 @@
 - 2장 "1. 아이는 구경거리가 아니에요": 현지 봉사 단체와 함께, 그 단체의 아동보호 규칙대로 · 보육원 방문 안 해요 · 방문자가 아이와 단둘이 있지 않아요 / 작게: With a local partner, under its child-protection rules. No orphanage visits. Never alone with a child.
 - 3장 "2. 사진은 동의부터": 보호자의 서면 동의 · 가장 힘든 순간은 찍지 않기 / 작게: A guardian's written consent. Never a child at their lowest moment.
 - 4장 "3. 이름과 장소는 함께 쓰지 않아요": 이름 + 학교 + 지역 = 한 아이를 찾을 수 있는 정보 / 작게: Never a name next to a school and a place.
-- 5장(CTA): "그래서 우리는 어른, 손, 교실, 창문을 찍어요. 원칙 전문은 프로필 링크 · 저장해 두세요" / 작게: Tomorrow is GivingTuesday — see you in the morning.
+- 5장(CTA): "그래서 우리는 어른, 손, 교실, 창문을 찍어요." + **"신청서는 1분 · 프로필 링크"**(이번 주 실험의 월요일 기준 CTA — 문구 그대로) / 작게: Tomorrow is GivingTuesday: time, not money.
 - 캡션 첫 줄(125자 안): "You may have noticed: no children's faces on this account. That's on purpose. 🪟"
-  → 영어 2~3줄(칼럼 1호에 적어 둔 원칙 그대로, 봉사도 이 규칙 아래서 한다) → 한국어 2~3줄("오리엘 계정에 아이 얼굴이 없는 건 일부러예요. 현장에 가기 전에 적어 둔 원칙을 그대로 지키고 있어요. 내일은 기빙튜즈데이, 아침에 만나요.") → 해시태그 7개: #childprotection #childrenfirst #volunteer #Philippines #OrielFoundation #아동보호 #해외봉사
+  → 영어 2~3줄(칼럼 1호에 적어 둔 원칙 그대로, 봉사도 이 규칙 아래서 한다) → 한국어 2~3줄("오리엘 계정에 아이 얼굴이 없는 건 일부러예요. 현장에 가기 전에 적어 둔 원칙을 그대로 지키고 있어요. 내일은 기빙튜즈데이, 아침에 만나요.") → 해시태그 5개(이번 주 실험 조건): #volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사
 - 스토리(선택): 4장 + 퀴즈 스티커 "이름·학교·지역, 셋 다 같이 쓰면?" (보기: 괜찮다 / 아이를 찾을 수 있다) → 응답 건수만 posted.md.
 
 **페이스북 글 (사진: 1장·3장, 한국어 먼저, 300~500자, 편지형)**
