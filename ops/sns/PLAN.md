@@ -4,52 +4,64 @@
 
 > ⚠️ 인스타 게시는 Claude in Chrome(@orielfoundation)에서. 내장 브라우저 인스타는 @lifejunjun이라 쓰지 않음 — marketing/sns-kit/README.md 참고.
 
-## 오늘 회의 결정 (2026-11-29)
+## 오늘 회의 결정 (2026-11-30)
 
-> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'보다 우선). 근거·분석은 [meetings/2026-11-29.md](meetings/2026-11-29.md).
-> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 지어낸 숫자·사례·일정, 아이 얼굴·이름. 텔레그램은 일시 중단(세준 11/29). 게시 직후 posted.md에 행 추가(11/27 저녁~11/28 기록 빠짐).
+> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'보다 우선). 근거·분석은 [meetings/2026-11-30.md](meetings/2026-11-30.md).
+> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 지어낸 숫자·사례·일정, 아이 얼굴·이름. 텔레그램은 일시 중단(세준 11/29). 게시 직후 posted.md에 행 추가. 11/29 저녁 게시도 아직 기록 없음 — 했으면 채우기.
 
-### ① 오늘 저녁 게시 — 11/29(일) 19:13 KST · 주제: "한 주 돌아보기 — 정해진 것, 아직 정해지는 것" (일=돌아보기, GivingTuesday D-2)
+### ① 오늘 저녁 게시 — 11/30(월) 19:13 KST · 주제: "아이 이야기를 올리는 우리의 규칙" (월=아이들·교육, GivingTuesday D-1)
 
-채널: 인스타 + 페북. **텔레그램 중단(세준 11/29), 링크드인 일요일 없음, X 계정 없음.**
-링크(UTM): `https://orielfoundation.org/volunteer/?utm_source=<instagram|facebook>&utm_medium=social&utm_campaign=20261129-week-review#apply`
-이미지 공통: 실제 현장 사진 없음 → 브랜드 카드(복숭아 #E9CFBB 바탕, 검정 #161514 Familjen Grotesk 굵은 글씨, 오른쪽 아래 작은 오리엘 창 아이콘·'oriel'). 아이 사진·얼굴 금지. 체크(✓)와 빈 원(○) 아이콘만 사용.
+채널: 인스타 + 페북 + **링크드인(월)**. 텔레그램 중단, X 계정 없음.
+근거 문서(새 규칙 만들지 말 것): 칼럼 1호 원칙 3·4번 — content/columns/2026-10-27-how-we-will-visit.md
+링크(UTM): `https://orielfoundation.org/columns/2026-10-27-how-we-will-visit/?utm_source=<instagram|facebook|linkedin>&utm_medium=social&utm_campaign=20261130-child-story-rules` (한국어 글은 `/ko/columns/…`)
+이미지 공통: 실제 사진 없음 → 브랜드 카드(복숭아 #E9CFBB 바탕, 검정 #161514 Familjen Grotesk 굵은 글씨, 오른쪽 아래 작은 오리엘 창 아이콘·'oriel'). **아이 사진·실루엣·그림 모두 금지** — 글자와 단순 아이콘(🪟, 자물쇠·손 모양 선 아이콘 정도)만.
 
 **인스타 캐러셀 (4:5, 1080×1350, 5장)**
-- 1장(훅): "봉사 신청 전에, 솔직한 목록부터." / 작게: Before you apply — the honest list.
-- 2장 "✓ 정해진 것": 이번 겨울 · 필리핀 · 5일 / 현지 봉사 단체와 함께, 그 단체의 아동보호 규칙을 따라요 / 작게: Winter · Philippines · 5 days · with a local volunteer organisation
-- 3장 "✓ 우리가 하지 않는 것": 고아원 방문 안 해요 · 보호자 동의 없는 사진 안 올려요 · 지금은 기부 받지 않아요(설립 준비 중) / 작게: No orphanage visits · No photos without consent · No donations yet
-- 4장 "○ 아직 정해지는 중": 날짜 · 지역 · 함께할 현지 단체 이름 · 참가 비용 안내 / 작게: Dates · Region · Partner name · Costs — coming soon
-- 5장(CTA): "정해지면 가장 먼저 알려 드릴게요. 신청서는 1분 · 프로필 링크 · 저장해 두세요" / 작게: GivingTuesday in 2 days.
-- 캡션 첫 줄(125자 안): "Before you sign up for anything, you deserve the honest list. ✓ what's decided, ○ what isn't yet. 🪟"
-  → 영어 3줄(이번 주 봉사 이야기를 나누며, 신청 전에 궁금할 부분을 정리 / 정해지지 않은 건 '정해지는 중'이라고 적는다 / 화요일 GivingTuesday엔 돈 말고 시간) → 한국어 2~3줄("한 주를 돌아보며, 정해진 것과 아직 정해지는 것을 솔직하게 정리했어요. 날짜·지역이 정해지면 여기서 가장 먼저 알려 드릴게요.") → 해시태그 7개: #volunteer #Philippines #volunteertrip #GivingTuesday #OrielFoundation #해외봉사 #필리핀봉사
-- (스토리 선택) 4장 + 질문 스티커 "가장 궁금한 건 무엇인가요?" → 답은 공개 공유하지 않고 건수만 posted.md에.
+- 1장(훅): "이 계정에서 아이 얼굴을 보기 어려운 이유." / 작게: Why you won't see children's faces here.
+- 2장 "1. 아이는 구경거리가 아니에요": 현지 봉사 단체와 함께, 그 단체의 아동보호 규칙대로 · 보육원 방문 안 해요 · 방문자가 아이와 단둘이 있지 않아요 / 작게: With a local partner, under its child-protection rules. No orphanage visits. Never alone with a child.
+- 3장 "2. 사진은 동의부터": 보호자의 서면 동의 · 가장 힘든 순간은 찍지 않기 / 작게: A guardian's written consent. Never a child at their lowest moment.
+- 4장 "3. 이름과 장소는 함께 쓰지 않아요": 이름 + 학교 + 지역 = 한 아이를 찾을 수 있는 정보 / 작게: Never a name next to a school and a place.
+- 5장(CTA): "그래서 우리는 어른, 손, 교실, 창문을 찍어요. 원칙 전문은 프로필 링크 · 저장해 두세요" / 작게: Tomorrow is GivingTuesday — see you in the morning.
+- 캡션 첫 줄(125자 안): "You may have noticed: no children's faces on this account. That's on purpose. 🪟"
+  → 영어 2~3줄(칼럼 1호에 적어 둔 원칙 그대로, 봉사도 이 규칙 아래서 한다) → 한국어 2~3줄("오리엘 계정에 아이 얼굴이 없는 건 일부러예요. 현장에 가기 전에 적어 둔 원칙을 그대로 지키고 있어요. 내일은 기빙튜즈데이, 아침에 만나요.") → 해시태그 7개: #childprotection #childrenfirst #volunteer #Philippines #OrielFoundation #아동보호 #해외봉사
+- 스토리(선택): 4장 + 퀴즈 스티커 "이름·학교·지역, 셋 다 같이 쓰면?" (보기: 괜찮다 / 아이를 찾을 수 있다) → 응답 건수만 posted.md.
 
-**페이스북 글 (사진: 2장·4장, 한국어 먼저, 300~500자, 편지형)**
-- 첫 문단: "일요일 저녁, 한 주를 돌아봐요. 이번 주 오리엘은 이번 겨울 필리핀 봉사 이야기를 여러 번 나눴어요."
-- 둘째: 신청하기 전에 알아야 할 걸 솔직하게 — 정해진 것(이번 겨울·5일·현지 봉사 단체와 함께, 그 단체의 아동보호 규칙) / 하지 않는 것(고아원 방문·동의 없는 사진·기부 받기 — 아직 설립 준비 중) / 아직 정해지는 것(날짜·지역·함께할 단체 이름·비용 안내).
-- 끝: 질문 "봉사를 떠나기 전, 여러분이 가장 먼저 확인하고 싶은 건 무엇인가요? 댓글로 알려 주시면 다음 안내에 담을게요." + 링크(UTM facebook) + 영어 2줄 요약("Decided: winter, Philippines, 5 days, with a local partner. Still being decided: dates, region, costs.") + 해시태그 #오리엘재단 #필리핀봉사
+**페이스북 글 (사진: 1장·3장, 한국어 먼저, 300~500자, 편지형)**
+- 첫 문단: "오리엘 페이지에서 아이들 얼굴을 거의 못 보셨을 거예요. 일부러 그렇게 하고 있어요."
+- 둘째: 첫 봉사를 떠나기 전에 적어 둔 원칙 — 현지 단체의 아동보호 규칙을 따르고, 보육원 방문은 하지 않고, 방문자가 아이와 단둘이 있지 않아요. 사진은 보호자 서면 동의를 받고, 아이가 가장 힘든 순간은 찍지 않고, 이름과 학교·지역을 함께 쓰지 않아요.
+- 셋째: "그래서 앞으로도 어른들의 손, 교실, 창문 같은 사진이 더 많을 거예요."
+- 끝: 질문 "아이 사진을 볼 때, 여러분은 어떤 점이 마음에 걸리셨나요? 댓글로 들려주세요." + 링크(UTM facebook, /ko/columns/…) + 영어 2줄 요약("No orphanage visits. No photo without a guardian's written consent. Never a name next to a school and a place.") + 해시태그 #오리엘재단 #아동보호
+- ⚠️ Chrome 페이스북이 로그아웃 상태면 지난번처럼 건너뛰고 posted.md에 기록(로그인 시도·계정 설정 변경 금지).
 
-**텔레그램:** 일시 중단(세준 11/29) — 게시·기록 생략.
-**링크드인:** 일요일 해당 없음.
-**X:** 계정 없음 → 생략.
+**링크드인 회사 페이지 글 (1,000~1,300자, 영어, 이미지 = 인스타 1장 카드 1장)**
+- 첫 2줄 훅: "Before our first volunteer trip, we wrote down how we'll take photos. It turned out to be the hardest rule to write."
+- 문단 1: 나쁜 의도 없이도 방문이 아이들에게 해가 될 수 있다는 점은 칼럼 1호에 출처와 함께 적어 둠(링크로만, 숫자는 새로 쓰지 않음 — 칼럼에 있는 숫자 인용 시 출처까지 함께).
+- 문단 2: 목록 3개 — ① 현지 파트너와 그 단체의 아동보호 규칙, 보육원 방문 없음, 아이와 단둘이 있지 않음 ② 보호자 서면 동의, 가장 힘든 순간 안 찍음 ③ 이름+학교+장소를 함께 공개하지 않음.
+- 문단 3: 재단을 만드는 입장에서 배운 점 — "모금에 유리한 사진"과 "아이에게 안전한 사진"이 다를 때 후자를 고르려면 규칙이 먼저 글로 있어야 한다. 아직 설립 준비 중이고 기부는 받지 않음.
+- 끝 질문: "If your company runs volunteer programmes, what photo rules do you follow?" + 링크(UTM linkedin) + 해시태그 4개 #ChildProtection #Safeguarding #Volunteering #Nonprofit
+- 세준 개인 퍼가기(선택, 세준 본인이 할 때만): "재단 만들면서 제일 오래 고민한 규칙은 사진이었습니다. 아이 얼굴 대신 어른들의 손을 찍기로 했어요." 1~2문장.
 
-### ② 내일 아침 게시 — 11/30(월) 08:23 KST · 종류: '날짜 하나' D-1 리마인더
+**텔레그램:** 일시 중단 — 생략. **X:** 계정 없음 — 생략.
 
-채널: 인스타 + 페북 (텔레그램 중단).
-- 이미지: 복숭아 바탕 큰 글씨 카드 "내일, 12월 1일." + 아래 중간 글씨 "돈 말고, 시간 한 시간." + 작게 "Tomorrow is GivingTuesday. Give an hour, not money." 인스타·페북 4:5(1080×1350), 인스타 스토리 9:16 판도 같은 문구.
-- 인스타 피드 문구: "Good morning 🪟 Tomorrow is GivingTuesday. Oriel has no donate button — just one ask: an hour of your time. 내일은 나눔의 날. 오리엘은 기부 대신 시간 한 시간을 부탁드려요. D-1" + 해시태그 5개(#GivingTuesday #volunteer #OrielFoundation #해외봉사 #필리핀봉사).
-- 인스타 스토리: 같은 카드 + 링크 스티커(UTM instagram, utm_campaign=20261130-am) 또는 '알림 받기' 없이 링크만.
-- 페북: "좋은 월요일 아침이에요. 내일 12월 1일은 세계 나눔의 날이에요. 오리엘은 아직 설립 준비 중이라 기부를 받지 않아요. 대신 한 시간만 내어 주실 수 있다면, 이번 겨울 필리핀 봉사 안내를 먼저 읽어 봐 주세요." + 링크(UTM facebook, utm_campaign=20261130-am).
-- 금지: 숫자·사례 새로 만들지 않음. 12/1 당일 게시물(posts.md)과 문구 겹치지 않게 짧게.
+### ② 내일 아침 게시 — 12/1(화) GivingTuesday 08:23 KST · 종류: 당일 캠페인 (posts.md 그대로)
+
+- **인스타:** marketing/2026-W49-givingtuesday/posts.md 'Instagram' 문구 그대로 + 이미지 givingtuesday-en-portrait.jpg + givingtuesday-ko-portrait.jpg(캐러셀 2장). 링크는 프로필 링크 하나(UTM instagram, givingtuesday2026). 스토리: ko-portrait 카드 + 링크 스티커 1개.
+- **링크드인 회사 페이지:** 12/1은 특별일 — posts.md 'LinkedIn 회사 페이지' 문구 그대로 + givingtuesday-en-portrait.jpg. (세준 개인 퍼가기 문구는 posts.md에 있음 — 세준 본인 몫.)
+- **페이스북 (posts.md에 없음 → 새로 정함, 한국어 먼저, 편지형 300~400자, 이미지 givingtuesday-ko-portrait.jpg):**
+  "오늘 12월 1일은 기빙튜즈데이, 세계 나눔의 날이에요. 그런데 오리엘은 오늘도 기부를 부탁드리지 않아요. 아직 설립 준비 중이라, 등록을 마치고 모든 기부를 공개 기록으로 남길 수 있을 때까지는 받지 않기로 했어요.
+  대신 시간을 나눠 주실 수 있다면 — ① 이번 겨울 필리핀 5일 봉사에 함께하기 ② 가르치기·요리·만들기·디자인·사진 같은 재능 보태기 ③ 필리핀·태국·베트남에서 믿을 만한 현지 단체 소개하기.
+  셋 중 하나라도 마음이 가시면 아래 링크에서 1분이면 신청돼요. 날짜와 지역은 정해지는 대로 이 페이지에서 가장 먼저 알려 드릴게요."
+  + 링크 1개 `https://orielfoundation.org/volunteer/?utm_source=facebook&utm_medium=social&utm_campaign=givingtuesday2026#apply` + 영어 1줄 "It's GivingTuesday. We're asking for time, not money." + 해시태그 #GivingTuesday #오리엘재단
+- **텔레그램·체인브리프:** posts.md에 판이 있지만 **텔레그램 일시 중단(세준 11/29)으로 올리지 않음.** 체인브리프 채널은 오리엘 SNS 직원 담당 아님(세준 판단).
+- **X:** 계정 없음 — 생략.
+- 원칙: 링크·버튼 하나(아이디어 3). 숫자·사례 새로 만들지 않음. 저녁(19:13)은 기본 계획대로 '감사 한 줄'만 — 텔레그램 중단이므로 인스타 스토리 또는 페북에 짧게(다음 회의에서 확정).
 
 ### ③ 이번 주 실험 진행 상황 (11/25~12/1)
 
-- 실험: GivingTuesday 카운트다운 '숫자 하나·방법 하나·링크 하나' → 신청 페이지 클릭이 평소 소개형보다 많은가. UTM `20261125-gt-countdown` vs `givingtuesday2026`. 두 번째 지표: 약속(댓글·스티커·투표) 건수.
-- 진행: 기록된 게시 = 11/25 아침, 11/26 아침·저녁, 11/27 아침. **11/27 저녁~11/28 기록 없음.** 클릭 숫자 확인 수단(사이트 분석) 기록 없음 → **비교 데이터 0, 기준선 만들기 단계 그대로.**
-- 변경: 텔레그램 중단으로 실험 채널은 인스타·페북·링크드인만. 오늘 저녁은 새 UTM `20261129-week-review`로 '조건 목록형'을 따로 기록.
-- 12/2 회의에서 할 일: UTM 클릭·인스타 저장·댓글/약속 건수를 **실제 확인한 숫자만** 정리. 오하늘·오아침은 게시 직후 posted.md에 행 추가(빠진 11/27 저녁~11/28 기록도 확인되면 채우기).
-- 다음 회의 후보(결정 아님): '신청하면 그다음은?' 단계 카드(오다정 절차 확인 후), 대림절 시리즈(세준 방향 확인 후).
+- 실험: GivingTuesday 카운트다운 '숫자 하나·방법 하나·링크 하나' → 신청 페이지 클릭이 평소 소개형보다 많은가. UTM `20261125-gt-countdown` 계열 vs `givingtuesday2026`. 두 번째 지표: 약속(댓글·스티커·투표) 건수.
+- 진행: 내일(12/1)이 마지막 날. 기록된 게시 = 11/25 아침, 11/26 아침·저녁, 11/27 아침, 11/28 저녁(인스타), 11/29 아침(인스타). 페북 2회 연속 로그아웃으로 빠짐. 확인된 반응 숫자는 모두 0 또는 '미확인'. **사이트 클릭 확인 수단(분석 도구) 기록 없음 → 클릭 비교는 이번 주 불가.**
+- 12/2 회의에서 할 일: 실험 종료 정리 — 인스타 게시물별 좋아요·저장·댓글을 **화면에서 직접 확인한 숫자만** 표로. 클릭 데이터가 없으면 "측정 불가"로 결론 내고, 다음 실험은 인스타 화면 안에서 셀 수 있는 지표(저장·스토리 응답 수)로 설계.
+- 다음 회의 후보(결정 아님): '준비 단계 체크' 진행판(실제 확정이 생길 때), '신청하면 그다음은?' 단계 카드(오다정 절차 확인 후), 대림절 시리즈(세준 방향 확인 후).
 
 ---
 
@@ -86,3 +98,4 @@
 - 2026-11-26 pm: 봉사자 안내는 'Q&A 캐러셀' — 1장 질문 훅("5일 동안 실제로 뭘 하나요?") → 장마다 실제로 받는 질문 1개+한 줄 답 → 마지막 장 현재 상태+CTA. 저장 유도형 FAQ가 비영리 캐러셀에서 잘 저장됨(Metricool 2026 캐러셀 가이드, nptechforgood 비영리 인스타 베스트프랙티스 참고 — 문구·사진 베끼지 않음). 답은 사이트 /volunteer/ 문구에서만.
 - 2026-11-29 회의: 봉사 모집은 '감동'보다 '조건 목록'(Gawad Kalinga 5일 행사 FAQ — 비용·숙소·미성년 동의서까지 명시). 우리는 정해진 것 ✓ / 정해지는 중 ○으로 정직하게. 시즌 CTA는 날짜 하나(World Vision 마감일형), 선택지는 3개 이하(Pencils of Promise 긴 목록 반면교사). 신청 후 단계는 번호로(Teach for the Philippines 선발 단계) — 실제 절차 확인 후에만.
 - 2026-11-28 pm: 참여형은 '고르기 캐러셀' — 1장 질문 훅 → 보기 A·B / C·D 두 장 → 안전 원칙 1장 → '댓글로 한 글자' CTA. 답 문턱을 한 글자로 낮춤(eMarketer '캐러셀+질문이 인스타 참여를 끈다', nptechforgood 비영리 인스타 베스트프랙티스 참고 — 문구·사진 베끼지 않음). 보기는 사이트 /volunteer/ 활동 문구에서만.
+- 2026-11-30 회의: 아이 이야기는 이름·장소를 빼고, 동의를 글에 적고, 가능하면 당사자(어른이 된 뒤) 목소리로(Blue Dragon 감사 편지). 신뢰는 '단계마다 보여 주겠다는 약속+실제 업데이트'(Children Believe) → 우리는 봉사 준비 ✓/○ 진행판으로, 실제 확정 때만. 버튼·링크는 하나(Virlanie 13개·UNICEF 3개 반면교사). 시즌 페이지는 끝나면 정리(UNICEF 2025판 방치).
