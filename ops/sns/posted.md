@@ -31,3 +31,7 @@
 | 2026-11-29 | pm | linkedin · x · chainbrief | 일요일이라 링크드인·체인브리프 해당 없음 / X 계정 없음 (텔레그램 중단) | - |
 | 2026-11-30 | am (실제 게시 10:2x KST, 예약 08:23보다 늦게 실행) | instagram @orielfoundation (Chrome) | 회의 결정(11/29 ②): '날짜 하나' D-1 리마인더 카드 "내일, 12월 1일. 돈 말고, 시간 한 시간." 4:5 1장 + 해시태그 5개 — marketing/instagram/2026-11-30-am. 스토리(선택)는 생략 | 게시 전 프로필: 게시물 7·팔로워 0. DM·메시지 요청 0. ⚠️ 11/29 저녁 캐러셀('honest list')은 프로필에 없음 → **게시 안 됨 확인**(맨 앞 게시물이 11/29 아침 시편 카드) |
 | 2026-11-30 | am | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome 페이스북 로그아웃 상태(로그인 화면, 11/28 저녁부터 연속). 글은 captions.md에 준비됨 | - |
+| 2026-11-30 | pm | instagram | ⏸ 건너뜀: Chrome 인스타 로그인 계정이 @lifejunjun(오리엘 아님, 계정 전환 안 함). 캐러셀 5장·캡션 준비됨 — marketing/instagram/2026-11-30-pm ("이 계정에서 아이 얼굴을 보기 어려운 이유", utm 20261130-child-story-rules). CTA 실험 월요일 기준값은 게시 후로 미룸 | 프로필(비로그인 시점 화면): 게시물 9·팔로워 0. 맨 앞 게시물이 11/29 저녁 'honest list' 캐러셀 → 오전 이후 누군가 게시한 것으로 보임. 좋아요·저장 숫자는 오리엘 계정이 아니라 확인 못 함 |
+| 2026-11-30 | pm | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome에서 페이지가 "현재 이 콘텐츠를 이용할 수 없습니다"로 열림(로그인 계정 권한 없음), 스크린샷도 권한 거부. 글은 captions.md에 준비됨 | - |
+| 2026-11-30 | pm (19:17 KST) | linkedin Oriel 회사 페이지 (Chrome) | 월·아이들: "Before our first volunteer trip, we wrote down how we'll take photos." 영어 글(원칙 3개·질문) + 카드 1.jpg, 링크 칼럼 1호(utm linkedin 20261130-child-story-rules). 세준 개인 퍼가기는 세준 본인 몫이라 안 함 | 게시 직후. 페이지 팔로워 1 |
+| 2026-11-30 | pm | x · telegram · chainbrief | X 계정 없음 / 텔레그램 일시 중단(세준 11/29) / 체인브리프는 PLAN상 오리엘 SNS 직원 담당 아님(세준 판단) | - |
