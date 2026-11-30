@@ -29,3 +29,5 @@
 | 2026-11-29 | pm (실행 11/30 02:5x KST, 예약 19:13보다 늦게 실행) | instagram @orielfoundation (Chrome) | 일·한 주 돌아보기 "Before you apply, the honest list" ✓/○ 캐러셀 5장(4:5) + 캡션 입력까지 완료 — marketing/instagram/2026-11-29-pm (utm 20261129-week-review). ⚠️ '공유하기' 누르는 순간 Chrome 확장 연결 끊김(맥 꺼짐/잠자기 추정) → **게시 여부 미확인**. 다음 회차가 프로필에서 확인하고, 없으면 같은 카드로 게시 | 직전 게시(11/29 아침 시편 카드) 화면에 좋아요·댓글 숫자 표시 없음 |
 | 2026-11-29 | pm | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome 확장 연결 끊김. 글은 captions.md에 준비됨 | - |
 | 2026-11-29 | pm | linkedin · x · chainbrief | 일요일이라 링크드인·체인브리프 해당 없음 / X 계정 없음 (텔레그램 중단) | - |
+| 2026-11-30 | am (실제 게시 10:2x KST, 예약 08:23보다 늦게 실행) | instagram @orielfoundation (Chrome) | 회의 결정(11/29 ②): '날짜 하나' D-1 리마인더 카드 "내일, 12월 1일. 돈 말고, 시간 한 시간." 4:5 1장 + 해시태그 5개 — marketing/instagram/2026-11-30-am. 스토리(선택)는 생략 | 게시 전 프로필: 게시물 7·팔로워 0. DM·메시지 요청 0. ⚠️ 11/29 저녁 캐러셀('honest list')은 프로필에 없음 → **게시 안 됨 확인**(맨 앞 게시물이 11/29 아침 시편 카드) |
+| 2026-11-30 | am | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome 페이스북 로그아웃 상태(로그인 화면, 11/28 저녁부터 연속). 글은 captions.md에 준비됨 | - |
