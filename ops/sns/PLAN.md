@@ -8,7 +8,8 @@
 
 ## 오늘 회의 결정 (2026-11-30)
 
-> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'보다 우선). 근거·분석은 [meetings/2026-11-30.md](meetings/2026-11-30.md).
+> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'보다 우선). 근거·분석은 [meetings/2026-11-30.md](meetings/2026-11-30.md) (1차 02:4x + 오후 2차 보강 18:4x KST — 2차는 저녁·아침 내용 변경 없음, 12/1 저녁 확정·공개 전환 반영).
+> ⚠️ 페북 Chrome 로그아웃 4회 연속(11/28 저녁~11/30 아침) — 세준에게 로그인 요청함. 로그아웃이면 계속 건너뛰고 기록.
 > 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 지어낸 숫자·사례·일정, 아이 얼굴·이름. 텔레그램은 일시 중단(세준 11/29). 게시 직후 posted.md에 행 추가. 11/29 저녁 게시도 아직 기록 없음 — 했으면 채우기.
 
 ### ① 오늘 저녁 게시 — 11/30(월) 19:13 KST · 주제: "아이 이야기를 올리는 우리의 규칙" (월=아이들·교육, GivingTuesday D-1)
@@ -16,7 +17,7 @@
 채널: 인스타 + 페북 + **링크드인(월)**. 텔레그램 중단, X 계정 없음.
 근거 문서(새 규칙 만들지 말 것): 칼럼 1호 원칙 3·4번 — content/columns/2026-10-27-how-we-will-visit.md
 링크(UTM): 인스타 프로필 링크·CTA는 실험 조건대로 신청 페이지 `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261130-child-story-rules#apply`. 페북·링크드인은 원칙 전문 칼럼 `https://orielfoundation.org/columns/2026-10-27-how-we-will-visit/?utm_source=<facebook|linkedin>&utm_medium=social&utm_campaign=20261130-child-story-rules` (한국어 글은 `/ko/columns/…`)
-> 오성장 주간 계획 표의 월요일 주제(‘봉사자는 교실에서 뭘 하나요?’)는 이 회의 결정으로 대체 — 11/26 Q&A와 겹쳐서. 실험 조건(5장·4:5·19:13·해시태그 5개·기존 CTA)은 그대로 지킴. 교실 주제는 다음 회의 후보. 인스타는 아직 비공개 → 이 게시물도 ‘쌓아 두기’로 기록.
+> 오성장 주간 계획 표의 월요일 주제(‘봉사자는 교실에서 뭘 하나요?’)는 이 회의 결정으로 대체 — 11/26 Q&A와 겹쳐서. 실험 조건(5장·4:5·19:13·해시태그 5개·기존 CTA)은 그대로 지킴. 교실 주제는 다음 회의 후보. 인스타 **공개 전환됨(세준 11/30 10:30)** → 이 캐러셀이 공개 상태 첫 캐러셀 = CTA 실험 월요일 기준값. 게시 시각 기록, 48시간 뒤(12/2) 좋아요·저장·팔로워를 직접 본 숫자로.
 이미지 공통: 실제 사진 없음 → 브랜드 카드(복숭아 #E9CFBB 바탕, 검정 #161514 Familjen Grotesk 굵은 글씨, 오른쪽 아래 작은 오리엘 창 아이콘·'oriel'). **아이 사진·실루엣·그림 모두 금지** — 글자와 단순 아이콘(🪟, 자물쇠·손 모양 선 아이콘 정도)만.
 
 **인스타 캐러셀 (4:5, 1080×1350, 5장)**
@@ -57,7 +58,12 @@
   + 링크 1개 `https://orielfoundation.org/volunteer/?utm_source=facebook&utm_medium=social&utm_campaign=givingtuesday2026#apply` + 영어 1줄 "It's GivingTuesday. We're asking for time, not money." + 해시태그 #GivingTuesday #오리엘재단
 - **텔레그램·체인브리프:** posts.md에 판이 있지만 **텔레그램 일시 중단(세준 11/29)으로 올리지 않음.** 체인브리프 채널은 오리엘 SNS 직원 담당 아님(세준 판단).
 - **X:** 계정 없음 — 생략.
-- 원칙: 링크·버튼 하나(아이디어 3). 숫자·사례 새로 만들지 않음. 저녁(19:13)은 기본 계획대로 '감사 한 줄'만 — 텔레그램 중단이므로 인스타 스토리 또는 페북에 짧게(다음 회의에서 확정).
+- 원칙: 링크·버튼 하나(아이디어 3). 숫자·사례 새로 만들지 않음. 저녁(19:13) '감사 한 줄'은 아래 ②-추가로 확정(11/30 오후 2차 회의).
+
+### ②-추가 12/1(화) 저녁 19:13 '감사 한 줄' (11/30 2차 회의 확정 · 12/1 회의에서 바꿔도 됨)
+- **인스타 스토리 1장**(피드 없음): marketing/sns-kit/follow-ko-story.jpg + 글자 "기빙튜즈데이, 함께 생각해 주셔서 고맙습니다. 🪟 날짜가 정해지면 여기서 가장 먼저 알려 드릴게요." + 링크 스티커 1개 `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=givingtuesday2026#apply`
+- **페북(로그인돼 있을 때만)** 2~3줄: "오늘 기빙튜즈데이 소식을 함께 봐 주셔서 고맙습니다. 오리엘은 오늘도 기부 대신 시간을 여쭸어요. 날짜와 지역이 정해지면 이 페이지에서 가장 먼저 알려 드릴게요." (사진 없음 또는 follow-ko-portrait.jpg, 링크 없음)
+- 금지: 신청·반응 건수 언급, "많은 분이" 같은 확인 안 된 표현. 링크드인(화)·텔레그램(중단) 없음.
 
 ### ③ 이번 주 실험 진행 상황 (11/25~12/1)
 
@@ -91,9 +97,10 @@
 
 ## 요일별 기본 주제 (저녁 19:13 메인)
 월 아이들·교육 / 화 파트너·현지 단체 / 수 재단 준비 과정 / 목 봉사자 안내 / 금 봉사·선교 / 토 참여형 / 일 한 주 돌아보기
-12/1(화) GivingTuesday: 아침 캠페인 별도, 저녁은 텔레그램 감사 한 줄만.
+12/1(화) GivingTuesday: 아침 캠페인 별도, 저녁은 감사 한 줄만(텔레그램 중단 → 인스타 스토리·페북, 위 ②-추가).
 
 ## 배운 점
+- 2026-11-30 오후 2차: 규칙 콘텐츠는 '안 하는 것 / 대신 하는 것' 맞대기 형식(Bahay Tuluyan 안전한 봉사·안전하지 않은 봉사 6:6 목록, ChildSafe 'THINK! 제목 → 짧은 설명 → 행동 한 줄'). 필리핀 현지 단체 중엔 단기 봉사·일회성 아이 행사를 아예 받지 않는 곳이 있음 → 5일 봉사는 파트너가 정한 범위 안의 일로만 소개, 파트너 고를 때 단기 봉사 기준 확인. 큰 재단 GivingTuesday 목록은 여전히 돈뿐(Save the Children 5가지, 2025판 방치). 버튼은 하나(ChildSafe 약 12개 반면교사). 문구·사진은 베끼지 않음.
 - 2026-11-30 이번 주 배운 점(오성장 주간): ① 비공개 계정은 비팔로워에게 게시물·릴스·스토리가 안 보여 탐색·릴스 발견이 막힌다 → 공개 전환이 첫 성장 조건, 전문가 계정이면 인사이트로 도달·저장 확인 가능([BIGVU 개인정보 설정 글](https://bigvu.tv/blog/instagram-privacy-settings-explained-use-grow-following/), [nptechforgood 10가지](https://www.nptechforgood.com/101-best-practices/10-instagram-best-practices-for-nonprofits/)). ② 비영리 인스타는 주 2~4회 꾸준히, 캐러셀 참여율이 단일 사진·릴스보다 높고, 해시태그는 구체적인 3~5개(같은 nptechforgood 글, Rival IQ·Socialinsider 인용) → 해시태그 7개를 5개로 줄임. ③ 큰 재단도 캠페인은 '약속 한 줄' 게시물+태그 1개+링크 1개로 단순하게(Room to Read [#MakeRoomtoRead 2026 툴킷](https://www.roomtoread.org/media/cqoplpxp/make_room_to_read_2026_social_toolkit_final.pdf) "Who's joining me?"), 링크드인 첫 팔로워는 1촌 초대·이메일 서명·사이트 팔로우 버튼·직원 공유로([LinkedIn for Nonprofits](https://nonprofit.linkedin.com/resource-hub/grow/utilize-your-network)). 문구·사진은 베끼지 않음.
 - 2026-11-24 pm: 캐러셀 5장 = 1장 '질문/한 문장' 훅 → 기준 3장(카드당 한 가지) → 마지막 장 현재 상태+CTA. '저장해 두세요'형 체크리스트가 저장 수를 끈다(Metricool·Sprout 캐러셀 가이드, Compassion 교회 파트너 선정 글 참고 — 문구·사진은 베끼지 않음). 캡션 첫 줄 125자 안 훅, 해시태그 6~8개.
 - 2026-11-25 회의: GivingTuesday 카운트다운은 '숫자 하나·방법 하나·링크 하나'(Givebutter 가이드). 숫자는 출처 확인된 것만, 겹치는 집계를 '나머지 절반'처럼 쓰지 말 것.
