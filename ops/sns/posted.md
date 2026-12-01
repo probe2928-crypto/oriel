@@ -42,3 +42,6 @@
 | 2026-12-01 | am | instagram | ⏸ 건너뜀: Chrome 인스타 로그인 계정이 @lifejunjun(오리엘 아님, 계정 전환 안 함). 프로필에 GivingTuesday 캐러셀 없음(맨 앞 'honest list'). 캐러셀(en+ko portrait)·캡션은 posts.md에 준비됨 | - |
 | 2026-12-01 | am | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome에서 "현재 이 콘텐츠를 이용할 수 없습니다" 2회(3회차 연속, 로그인 계정 권한 없음). 글은 PLAN ②에 준비됨 | - |
 | 2026-12-01 | am | telegram · chainbrief · x | 텔레그램 일시 중단(세준 11/29) — 예약 프롬프트의 텔레그램·체인브리프 지시보다 PLAN 우선 / X 계정 없음 | - |
+| 2026-12-02 | am | instagram | ⏸ 건너뜀: Chrome 인스타 로그인 계정이 @lifejunjun(오리엘 아님, 계정 전환 안 함, 4회차 연속). 회의 결정 ② '한 번 해 보기' 카드·캡션 준비됨 — marketing/instagram/2026-12-02-am (utm 20261202-one-step) | - |
+| 2026-12-02 | am | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome에서 "현재 이 콘텐츠를 이용할 수 없습니다"(4회차 연속). 글은 captions.md에 준비됨 | - |
+| 2026-12-02 | am | telegram · linkedin · x | 텔레그램 일시 중단(세준 11/29, PLAN 우선) / 링크드인 아침 없음 / X 계정 없음 | - |
