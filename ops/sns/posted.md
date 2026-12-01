@@ -35,3 +35,6 @@
 | 2026-11-30 | pm | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome에서 페이지가 "현재 이 콘텐츠를 이용할 수 없습니다"로 열림(로그인 계정 권한 없음), 스크린샷도 권한 거부. 글은 captions.md에 준비됨 | - |
 | 2026-11-30 | pm (19:17 KST) | linkedin Oriel 회사 페이지 (Chrome) | 월·아이들: "Before our first volunteer trip, we wrote down how we'll take photos." 영어 글(원칙 3개·질문) + 카드 1.jpg, 링크 칼럼 1호(utm linkedin 20261130-child-story-rules). 세준 개인 퍼가기는 세준 본인 몫이라 안 함 | 게시 직후. 페이지 팔로워 1 |
 | 2026-11-30 | pm | x · telegram · chainbrief | X 계정 없음 / 텔레그램 일시 중단(세준 11/29) / 체인브리프는 PLAN상 오리엘 SNS 직원 담당 아님(세준 판단) | - |
+| 2026-12-01 | pm (실행 20:1x KST, 예약 19:13보다 늦게 실행) | instagram 스토리 | ⏸ 건너뜀: Chrome 인스타 로그인 계정이 @lifejunjun(오리엘 아님, 계정 전환 안 함). PLAN ②-추가 '감사 한 줄' 스토리(follow-ko-story.jpg + 링크 스티커 givingtuesday2026)는 다음에 오리엘 계정일 때 올릴지 회의에서 판단 | 오리엘 계정이 아니라 반응·DM 확인 못 함 |
+| 2026-12-01 | pm | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome에서 페이지가 "현재 이 콘텐츠를 이용할 수 없습니다"로 열림(11/30 저녁에 이어 2회째, 로그인 계정 권한 없음) | - |
+| 2026-12-01 | pm | telegram · linkedin · x · chainbrief | 텔레그램 일시 중단(세준 11/29, 예약 프롬프트의 '텔레그램 감사 한 줄'보다 PLAN 지시 우선) / 화요일이라 링크드인 해당 없음 / X 계정 없음 / 체인브리프 담당 아님 | - |
