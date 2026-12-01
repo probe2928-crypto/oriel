@@ -17,14 +17,14 @@
 - 근거 문장만 사용: 칼럼 5호 `2026-11-18-a-giving-day-without-a-donate-button`, 칼럼 2호 `2026-10-28-what-we-will-put-on-the-record`(장부·영수증 부분만 — 디지털 자산·체인 부분은 쓰지 않음).
 - 카드: "기부 버튼이 없는 재단입니다. 아직은." / small "No donate button. Not yet." / "등록을 마치면 — 공개 장부 · 영수증". 브랜드 카드(복숭아 #E9CFBB·검정 #161514), 아이 사진 금지.
 - 인스타 캡션 첫 줄: "Yesterday was GivingTuesday, and we still didn't ask for money. Here's why. 🪟" → 영어 2줄 → 한국어 2~3줄 → 해시태그 5개 #volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사.
-- 페북 끝 질문: "단체를 믿게 되는 순간은 언제였나요?" / 링크드인 첫 줄 "Yesterday was GivingTuesday. We didn't ask for a single dollar." 끝 질문 "What made you trust a nonprofit for the first time?" 해시태그 #Nonprofit #Transparency #GivingTuesday #Volunteering.
+- 페북 끝 질문: "단체를 믿게 되는 순간은 언제였나요?" / 링크드인은 어젯밤(12/1 20:2x) GivingTuesday 글의 후속 — 첫 줄 "Yesterday we asked for time, not money. Here is what we'll do on the day we can finally accept a gift."(같은 말 반복 금지), 끝 질문 "What made you trust a nonprofit for the first time?" 해시태그 #Nonprofit #Transparency #GivingTuesday #Volunteering.
 - 링크(채널당 1개): `https://orielfoundation.org/columns/2026-11-18-a-giving-day-without-a-donate-button/?utm_source=<instagram|facebook|linkedin>&utm_medium=social&utm_campaign=20261202-no-donate-yet` (한국어 글은 `/ko/columns/…`, 인스타는 프로필 링크).
 - 채널별 전체 문구는 회의록 ①.
 
 ### ② 12/2(수) 아침 08:23 — '한 번 해 보기' 한 문장 카드
 - 인스타(오리엘 계정일 때만) 4:5 카드 1장: "한 번 해 보기는 1분이면 돼요." / small "One small step: a 1-minute form." / "이번 겨울 · 필리핀 5일 봉사 · 날짜·지역 정하는 중". 캡션 첫 줄 "Not ready to commit? Start with one minute. 🪟" + 한국어 1~2줄 + 해시태그 5개. 링크 `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261202-one-step#apply`.
 - 페북(열릴 때만): 같은 카드 + 2~3줄 + 링크 1개(utm_source=facebook). 링크드인 아침 없음.
-- 금지: "어제 함께해 주셔서 고맙습니다"(12/1 아침 게시 기록 없음), 신청·반응 건수, 신청 후 절차. 12/1 GivingTuesday 카드·감사 스토리는 날짜가 지나 다시 올리지 않음.
+- 금지: "어제 함께해 주셔서 고맙습니다"(인스타·페북엔 12/1 게시 없음 — 링크드인만 12/1 20:2x 게시), 신청·반응 건수, 신청 후 절차. 12/1 GivingTuesday 카드·감사 스토리는 날짜가 지나 다시 올리지 않음.
 
 ### ③ 이번 주 실험
 - GivingTuesday 카운트다운 실험(11/25~12/1) 종료 = **측정 불가**(공개 전환 늦음·오리엘 계정 게시 실패·클릭 측정 수단 없음). 12/2 회의는 직접 본 숫자 표만 남기고 닫음.
