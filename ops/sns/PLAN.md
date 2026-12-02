@@ -8,29 +8,29 @@
 
 > ⚠️ 인스타 게시는 Claude in Chrome(@orielfoundation)에서. 내장 브라우저 인스타는 @lifejunjun이라 쓰지 않음 — marketing/sns-kit/README.md 참고.
 
-## 오늘 회의 결정 (2026-12-01)
+## 오늘 회의 결정 (2026-12-02)
 
-> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'·'다음 주' 표보다 우선). 근거·분석·채널별 전문은 [meetings/2026-12-01.md](meetings/2026-12-01.md) — **회의가 20:1x KST에 열려 12/1 저녁은 이미 지나감 → 이번 결정은 12/2(수) 아침 + 12/2(수) 저녁.**
-> ⚠️ Chrome 인스타가 11/30·12/1 저녁 연속 **@lifejunjun** 로그인, 페북 Oriel 페이지는 연속 **"콘텐츠를 이용할 수 없음"** → 세준에게 알림(12/1). 오리엘 계정이 아니면 계속 건너뛰고 기록(계정 전환·로그인 시도 금지). 지금 실제로 올라가는 채널은 링크드인뿐.
-> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 지어낸 숫자·사례·일정, 아이 얼굴·이름, 크립토·디지털 자산 언급. 텔레그램 일시 중단. 게시 직후 posted.md에 행 추가.
+> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'·'다음 주' 표보다 우선). 근거·분석·채널별 전문은 [meetings/2026-12-02.md](meetings/2026-12-02.md) — **회의가 20:5x KST에 열려 12/2 저녁분은 어제 결정([meetings/2026-12-01.md](meetings/2026-12-01.md) ①)대로 실행 중 → 이번 결정은 12/3(목) 아침 + 12/3(목) 저녁.**
+> 페북 오리엘 페이지는 재활성화됨(맨 위 메모) → 매 회차 정상 게시. 인스타 Chrome이 @lifejunjun이면 계속 건너뛰고 기록(계정 전환·로그인 시도 금지).
+> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 지어낸 숫자·사례·일정(칼럼의 '2027년 1월' 출범 문장도 SNS엔 쓰지 않음), 아이 얼굴·이름, 파트너 이름, 크립토·디지털 자산 언급, 출발 전 교육·서약 절차(미정). 텔레그램 중단. 게시 직후 posted.md에 행 추가.
 
-### ① 12/2(수) 저녁 19:13 — "기부 버튼이 없는 재단입니다. 아직은." (수=재단 준비 과정, GivingTuesday 다음 날)
-- 채널: 인스타(단일 카드 4:5) + 페북(같은 카드, 한국어 편지형 300~450자) + **링크드인(영어 1,000~1,300자, 카드 영어판)**. 텔레그램·X 없음.
-- 근거 문장만 사용: 칼럼 5호 `2026-11-18-a-giving-day-without-a-donate-button`, 칼럼 2호 `2026-10-28-what-we-will-put-on-the-record`(장부·영수증 부분만 — 디지털 자산·체인 부분은 쓰지 않음).
-- 카드: "기부 버튼이 없는 재단입니다. 아직은." / small "No donate button. Not yet." / "등록을 마치면 — 공개 장부 · 영수증". 브랜드 카드(복숭아 #E9CFBB·검정 #161514), 아이 사진 금지.
-- 인스타 캡션 첫 줄: "Yesterday was GivingTuesday, and we still didn't ask for money. Here's why. 🪟" → 영어 2줄 → 한국어 2~3줄 → 해시태그 5개 #volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사.
-- 페북 끝 질문: "단체를 믿게 되는 순간은 언제였나요?" / 링크드인은 어젯밤(12/1 20:2x) GivingTuesday 글의 후속 — 첫 줄 "Yesterday we asked for time, not money. Here is what we'll do on the day we can finally accept a gift."(같은 말 반복 금지), 끝 질문 "What made you trust a nonprofit for the first time?" 해시태그 #Nonprofit #Transparency #GivingTuesday #Volunteering.
-- 링크(채널당 1개): `https://orielfoundation.org/columns/2026-11-18-a-giving-day-without-a-donate-button/?utm_source=<instagram|facebook|linkedin>&utm_medium=social&utm_campaign=20261202-no-donate-yet` (한국어 글은 `/ko/columns/…`, 인스타는 프로필 링크).
+### ① 12/3(목) 저녁 19:13 — "봉사자도 같은 규칙 아래 갑니다: 사진 찍기 전에 먼저 묻기" (목=봉사자 안내, 칼럼 7호)
+- 채널: 인스타(오리엘 계정일 때만) + 페북. 링크드인(목)·텔레그램·X 없음.
+- 근거 문장만: 칼럼 7호 `content/columns/2026-12-02-whose-story-is-it.md` 'What we will do'(두 번 묻기·일하는 모습·도시와 나라까지만·24시간 안에 내림), 칼럼 1호 원칙 3번, 사이트 /volunteer/ "no volunteer left alone with a child".
+- **인스타 = `marketing/instagram/2026-11-30-pm/1~5.jpg` 그대로(CTA 실험 기준값, 이미지 수정 금지), 캡션만 새로.** 첫 줄 "Before any camera comes out, we ask twice. Volunteers follow the same rule. 🪟" → 영어 2~3줄(보호자 서면 동의+아이 본인 동의, 싫다면 찍지 않음 / 얼굴 대신 손·책·교실·일하는 어른 / 요청 시 24시간 안에 내림 / "Volunteering with us happens under these same rules. Application takes a minute: link in profile.") → 한국어 2~3줄("카메라를 꺼내기 전에 두 번 물어요. 보호자에게, 그리고 아이에게. 아이가 싫다고 하면 찍지 않아요. 봉사자도 같은 규칙 아래 함께 가요. 신청은 1분, 프로필 링크에서.") → 해시태그 5개 #volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사. 11/30 캡션의 "내일은 기빙튜즈데이" 줄 금지. posted.md에 'CTA 실험 기준값'이라고 표시.
+- **페북** = `public/og/ko--columns--2026-12-02-whose-story-is-it.jpg` 1장 + 한국어 먼저 편지형 350~500자(위 칼럼 7호 약속 4가지 + "함께 가는 봉사자도 같은 규칙 아래 가요") + 끝 질문 "봉사 가서 사진을 찍을 때, 여러분은 무엇을 먼저 생각하세요? 댓글로 들려주세요." + 링크 `https://orielfoundation.org/ko/columns/2026-12-02-whose-story-is-it/?utm_source=facebook&utm_medium=social&utm_campaign=20261203-ask-twice` + 영어 1줄 "We ask twice before any photo: the guardian, and the child." + #오리엘재단 #아동보호. 아침 페북이 실제로 올라갔을 때만 첫 줄에 "오늘 아침 한 문장에 이어" 연결.
 - 채널별 전체 문구는 회의록 ①.
 
-### ② 12/2(수) 아침 08:23 — '한 번 해 보기' 한 문장 카드
-- 인스타(오리엘 계정일 때만) 4:5 카드 1장: "한 번 해 보기는 1분이면 돼요." / small "One small step: a 1-minute form." / "이번 겨울 · 필리핀 5일 봉사 · 날짜·지역 정하는 중". 캡션 첫 줄 "Not ready to commit? Start with one minute. 🪟" + 한국어 1~2줄 + 해시태그 5개. 링크 `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261202-one-step#apply`.
-- 페북(열릴 때만): 같은 카드 + 2~3줄 + 링크 1개(utm_source=facebook). 링크드인 아침 없음.
-- 금지: "어제 함께해 주셔서 고맙습니다"(인스타·페북엔 12/1 게시 없음 — 링크드인만 12/1 20:2x 게시), 신청·반응 건수, 신청 후 절차. 12/1 GivingTuesday 카드·감사 스토리는 날짜가 지나 다시 올리지 않음.
+### ② 12/3(목) 아침 08:23 — '한 문장 규칙' 카드
+- 인스타(오리엘 계정일 때만) + 페북: 4:5 카드 1장(브랜드 카드, 아이 사진 금지). 큰 글씨 "봉사자는 아이와 단둘이 있지 않아요." / 작게 "No volunteer is ever alone with a child." / 아래 작게 "현지 봉사 단체의 아동보호 규칙을 따라요 · 이번 겨울 필리핀 5일".
+- 인스타 캡션: "One rule we never bend. 🪟" + 한국어 1~2줄("함께 가는 현지 단체의 아동보호 규칙을 따르고, 봉사자는 아이와 단둘이 있지 않아요. 오늘 저녁엔 사진 이야기로 만나요.") + 해시태그 5개.
+- 페북: 같은 카드 + 2~3줄 + 링크 `https://orielfoundation.org/ko/volunteer/?utm_source=facebook&utm_medium=social&utm_campaign=20261203-one-rule`. 링크드인 아침 없음.
+- 금지: 날짜·지역 확정 표현, 신청·반응 건수, 파트너 이름.
 
-### ③ 이번 주 실험
-- GivingTuesday 카운트다운 실험(11/25~12/1) 종료 = **측정 불가**(공개 전환 늦음·오리엘 계정 게시 실패·클릭 측정 수단 없음). 12/2 회의는 직접 본 숫자 표만 남기고 닫음.
-- CTA 실험(11/30~12/6): 월요일 기준값(11/30 캐러셀) 미게시 → **인스타가 오리엘 계정으로 돌아오는 첫 저녁(12/3 이후)에 marketing/instagram/2026-11-30-pm 캐러셀을 그대로 올려 기준값**으로. 금요일 팔로우 CTA는 유지, 둘 사이 48시간 안 되면 금요일분 하루 미룸. 12/3까지 안 풀리면 다음 주로 미룸(오성장 판단).
+### ③ 이번 주 실험 (CTA 11/30~12/6)
+- 12/3 저녁 인스타가 오리엘 계정이면 11/30 캐러셀 = 월요일 기준값 → **금요일 팔로우 CTA 캐러셀(12/4)은 12/5(토) 19:13로 하루 미룸**(48시간 간격). 12/4 금 저녁은 인스타 없이 페북+링크드인만 '봉사·선교' 주제로(다음 회의에서 확정).
+- 12/3 저녁에도 인스타가 안 되면 실험은 **다음 주로 이월**(오성장), 금요일 캐러셀은 인스타 복구 시 일반 게시.
+- 페북은 실험 대상 아님.
 
 ---
 
@@ -60,6 +60,7 @@
 12/1(화) GivingTuesday: 아침 캠페인 별도, 저녁은 감사 한 줄만(텔레그램 중단 → 인스타 스토리·페북, 위 ②-추가).
 
 ## 배운 점
+- 2026-12-02 회의: 캠페인 페이지 절반을 FAQ로(Compassion UK [Christmas Appeal 2026](https://www.compassionuk.org/christmas/)), 여러 목소리 짧은 인용 모음(Compassion US 크리스마스 블로그 — 우리는 어른 목소리로만), 가명이면 '가명'이라 적고 장소 순서로 쓰는 현장기(UNICEF 태국 [From classrooms to construction camps](https://www.unicef.org/thailand/blog/from-classrooms-to-construction-camps)), 봉사자 안내는 '출발 전 동의하는 것' 목록([Responsible Travel 기준](https://www.responsibletravel.com/copy/volunteering-with-children-guidelines)). 지난 마감일 방치 반면교사 3번째. 문구·사진은 베끼지 않음.
 - 2026-12-01 회의: 시즌 당일 빈 페이지·지난 매칭 문구는 신뢰를 깎음(Water Mission GivingTuesday 페이지 자리채움 글) → 못 올린 캠페인은 지난 뒤 억지로 다시 쓰지 않음. '왜 지금 + 돈이 어디로'(Room to Read 연말 글)를 우리는 '왜 아직 + 받으면 이렇게 보여 줌'으로. 봉사는 '한 번 해 보기' 문턱(Hands On Manila), 보고는 정해진 주기 편지형(GlobalGiving 프로젝트 보고 — 단, 아이 이름+상태 공개는 반면교사). 문구·사진은 베끼지 않음.
 - 2026-11-30 pm: 아동보호 규칙은 '우리가 그만둔/안 하는 것 + 이유' 정책 설명 게시물로(Compassion UK [아이 이름 전체 공개를 멈춘 이유](https://compassionuk.org/blogs/we-stopped-sharing-childrens-full-names), Children Inc. [Sharing responsibly](https://www.children.org/stories/2026/04_april/sharing-responsibly-protecting-children-on-social-media)) — 신뢰형 콘텐츠는 규칙 3개 이하·장당 1개, 마지막 장은 '대신 이렇게 한다'. 문구·사진은 베끼지 않음.
 - 2026-11-30 오후 2차: 규칙 콘텐츠는 '안 하는 것 / 대신 하는 것' 맞대기 형식(Bahay Tuluyan 안전한 봉사·안전하지 않은 봉사 6:6 목록, ChildSafe 'THINK! 제목 → 짧은 설명 → 행동 한 줄'). 필리핀 현지 단체 중엔 단기 봉사·일회성 아이 행사를 아예 받지 않는 곳이 있음 → 5일 봉사는 파트너가 정한 범위 안의 일로만 소개, 파트너 고를 때 단기 봉사 기준 확인. 큰 재단 GivingTuesday 목록은 여전히 돈뿐(Save the Children 5가지, 2025판 방치). 버튼은 하나(ChildSafe 약 12개 반면교사). 문구·사진은 베끼지 않음.
