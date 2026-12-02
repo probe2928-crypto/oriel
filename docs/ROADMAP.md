@@ -25,6 +25,7 @@ The daily improvement task reads and updates this file. Top = highest priority. 
 - [ ] 한국어판: 칼럼·읽을거리 본문 문장도 한 번 소리 내어 읽듯 다듬기 (맞춤법·번역투)
 
 ## 완료
+- 2026-12-02 오리글: 이번 회차 산출물 — 칼럼 No.7(누구의 이야기인가: 사진 찍는 방법 — UEA 자선 광고 541장 중 아이 21%(2005/6년 42%), Bond 2024 윤리적 스토리텔링 지침)·읽을거리 No.8(유니세프 필리핀 11/30 5학년 읽기 10→14%·수학 17→26%, Brave·The Giving Block 크립토 GivingTuesday 캠페인 12/1), og 4장, 링크드인·텔레그램 초안(marketing/columns). 배포 실패 없음. jUN PC 오프라인(마지막 접속 약 22일 전)이라 inbox 확인·홍보 폴더 저장 건너뜀. 텔레그램 채널 게시는 세준 일시 중단(11/29) + 브라우저 창 없음으로 하지 않음
 - 2026-11-25 오리글: 칼럼 No.6(4주째 진행 보고 — 한 일·아직 안 된 일, 세계은행 2026-04-03 필리핀 10세 91% 읽기 이해 못 함)·읽을거리 No.7(캄보디아 WFP 급식 인수 11/3, 영국 manifesto 'Mind the Engagement Gap 2026' 부담스러운 요청 34%), og 10장(빠져 있던 활동 일지·follow·volunteer 포함), 링크드인·텔레그램 초안(marketing/columns). jUN PC 오프라인(마지막 접속 약 15일 전)이라 inbox 확인·홍보 폴더 저장 건너뜀. 텔레그램 채널 게시는 브라우저 창이 없어 하지 않음
 - 2026-11-18 오리글: 칼럼 No.5(기부 버튼 없는 나눔의 날 — GivingTuesday 2025 참여 3,810만 명 중 돈을 낸 1,910만 명, 통계청 2025 사회조사 기부 경험 26.1%)·읽을거리 No.6(아세안 기초학력 선언 11/15, 2026 후룬 중국 자선 명단 교육 69%), og 4장, 링크드인·텔레그램 초안(marketing/columns). jUN PC 오프라인이라 inbox 확인·홍보 폴더 저장은 건너뜀. 텔레그램 채널 게시는 브라우저 창이 없어 하지 않음
 - 2026-11-11 칼럼 No.4(교사 부족·초1 감소)·읽을거리 No.5(학교에 붙잡아 두는 것), og 4장. GivingTuesday 창 이미지 영/한 × 세로·가로 4장과 서포터 신청 QR 2장(marketing/2026-W49-givingtuesday). og 글꼴: 로컬에 Familjen Grotesk·Noto Sans KR/TC가 없으면 대체 글꼴로 그려지므로 ~/.fonts에 google/fonts 원본을 받아 둘 것
