@@ -50,3 +50,6 @@
 | 2026-12-02 | pm (실행 20:58 KST, 예약 19:13보다 늦게 실행) | facebook Oriel 페이지 (Chrome, Oriel Foundation으로 작성) | 수·재단 준비 과정: "기부 버튼이 없는 재단입니다. 아직은." 01-portrait-ko.jpg + 한국어 편지형 글·질문·/ko/columns 칼럼 5호 링크(utm facebook 20261202-no-donate-yet). '지금 전화' 팝업은 '나중에 하기' | 게시 직후 조회 0. 페이지 팔로워 0 |
 | 2026-12-02 | pm (21:0x KST) | linkedin Oriel 회사 페이지 (Chrome) | 같은 주제 영어 글(장부·영수증 2가지·질문) + 01-portrait-en.jpg, 칼럼 5호 링크(utm linkedin 20261202-no-donate-yet) — urn:li:activity:7533862547490320384. 세준 개인 퍼가기는 세준 본인 몫이라 안 함 | 직전 게시(12/1 GivingTuesday 글): 반응 1·댓글 0. 페이지 팔로워 1 |
 | 2026-12-02 | pm | x · telegram · chainbrief | X 계정 없음 / 텔레그램 일시 중단(세준 11/29, PLAN 우선) / 수요일이라 체인브리프 해당 없음 | - |
+| 2026-12-03 | am (실행 12:5x KST, 예약 08:23보다 늦게 실행) | facebook Oriel 페이지 (Chrome, Oriel Foundation으로 작성) | 회의 결정(12/2 ②) '한 문장 규칙' 카드 "봉사자는 아이와 단둘이 있지 않아요." — marketing/instagram/2026-12-03-am/01-portrait.jpg + 한국어 3줄·영어 1줄·/ko/volunteer/ 링크(utm facebook 20261203-one-rule). '지금 전화' 팝업은 '나중에 하기' | 게시 직후. 페이지 팔로워 0 |
+| 2026-12-03 | am | instagram | ⏸ 건너뜀: Chrome 인스타 로그인 계정이 @lifejunjun(오리엘 아님, 계정 전환 안 함, 6회차 연속). 카드·캡션 준비됨 — marketing/instagram/2026-12-03-am/captions.md | - |
+| 2026-12-03 | am | telegram · linkedin · x | 텔레그램 일시 중단(세준 11/29, PLAN 우선) / 링크드인 아침 없음 / X 계정 없음 | - |
