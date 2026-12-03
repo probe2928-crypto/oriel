@@ -53,3 +53,6 @@
 | 2026-12-03 | am (실행 12:5x KST, 예약 08:23보다 늦게 실행) | facebook Oriel 페이지 (Chrome, Oriel Foundation으로 작성) | 회의 결정(12/2 ②) '한 문장 규칙' 카드 "봉사자는 아이와 단둘이 있지 않아요." — marketing/instagram/2026-12-03-am/01-portrait.jpg + 한국어 3줄·영어 1줄·/ko/volunteer/ 링크(utm facebook 20261203-one-rule). '지금 전화' 팝업은 '나중에 하기' | 게시 직후. 페이지 팔로워 0 |
 | 2026-12-03 | am | instagram | ⏸ 건너뜀: Chrome 인스타 로그인 계정이 @lifejunjun(오리엘 아님, 계정 전환 안 함, 6회차 연속). 카드·캡션 준비됨 — marketing/instagram/2026-12-03-am/captions.md | - |
 | 2026-12-03 | am | telegram · linkedin · x | 텔레그램 일시 중단(세준 11/29, PLAN 우선) / 링크드인 아침 없음 / X 계정 없음 | - |
+| 2026-12-03 | pm | instagram | ⏸ 건너뜀: Chrome 인스타 로그인 계정이 @lifejunjun(오리엘 아님, 계정 전환 안 함, 7회차 연속). 회의 결정 ① 캡션 준비됨 — marketing/instagram/2026-12-03-pm/captions.md(이미지는 2026-11-30-pm/1~5.jpg 그대로). CTA 실험은 PLAN ③대로 **다음 주로 이월** | 오리엘 계정이 아니라 반응·DM 확인 못 함 |
+| 2026-12-03 | pm (실행 20:45 KST, 예약 19:13보다 늦게 실행) | facebook Oriel 페이지 (Chrome, Oriel Foundation으로 작성) | 목·봉사자 안내 "사진 찍기 전에 두 번 묻기" — public/og/ko--columns--2026-12-02-whose-story-is-it.jpg + 한국어 편지형 글(아침 글 연결 첫 줄)·질문·칼럼 7호 링크(utm facebook 20261203-ask-twice)+영어 1줄. '지금 전화' 팝업은 '나중에 하기' | 직전 게시(12/3 아침 한 문장 카드): 조회 0·반응 0·댓글 0. 페이지 팔로워 0 |
+| 2026-12-03 | pm | linkedin · telegram · x · chainbrief | 목요일이라 링크드인 해당 없음 / 텔레그램 일시 중단(세준 11/29, PLAN 우선) / X 계정 없음 / 체인브리프는 월요일만 | - |
