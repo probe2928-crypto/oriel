@@ -59,3 +59,6 @@
 | 2026-12-04 | am (실행 08:26 KST) | facebook Oriel 페이지 (Chrome, Oriel Foundation으로 작성) | 회의 결정(12/3 ②) '한 줄 원칙' 카드 "한 번의 큰 선물보다, 끊기지 않는 작은 도움." — marketing/instagram/2026-12-04-am/01-portrait.jpg + 한국어 3줄·영어 1줄·/ko/about/ 링크(utm facebook 20261204-small-help). '지금 전화' 팝업은 '나중에 하기' | 게시 직후. 직전 게시(12/3 저녁 칼럼 7호): 조회 0 |
 | 2026-12-04 | am | instagram | ⏸ 건너뜀: Chrome 인스타 로그인 계정이 @lifejunjun(오리엘 아님, 계정 전환 안 함, 8회차 연속). 카드·캡션 준비됨 — marketing/instagram/2026-12-04-am/captions.md ('실험 아님') | - |
 | 2026-12-04 | am | telegram · linkedin · x | 텔레그램 일시 중단(세준 11/29, PLAN 우선) / 링크드인 아침 없음 / X 계정 없음 | - |
+| 2026-12-07 | am | instagram | ⏸ 건너뜀: Chrome 인스타 **로그아웃 상태**(로그인 화면, 로그인 시도 안 함). 회의 지시 없음(PLAN '오늘 회의 결정'은 12/5·12/6분) → 기본 순환 ② '오늘의 사실' 카드 "91%"(World Bank Philippines Learning Poverty Brief 2024, 코로나 휴교 이전 자료) 준비됨 — marketing/instagram/2026-12-07-am/01-portrait.jpg·captions.md | - |
+| 2026-12-07 | am | facebook Oriel 페이지 | ⏸ 건너뜀: Chrome 페이스북 **로그아웃 상태**(페이지가 'Oriel Foundation 콘텐츠 더 보기' 로그인 창으로 열림, 로그인 시도 안 함). 같은 카드+편지형 글 captions.md에 준비됨(utm facebook 20261207-am) | - |
+| 2026-12-07 | am | telegram · linkedin · x | 텔레그램 일시 중단(세준 11/29, PLAN 우선) / 링크드인 아침 없음 / X 계정 없음. 참고: posted.md에 12/4 저녁~12/6 기록 없음 | - |
