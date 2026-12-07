@@ -34,6 +34,27 @@
 ## 다음 주
 (오성장이 채울 칸. 비어 있으면 요일별 기본 주제를 따른다.)
 
+### 2026-12-07(월) ~ 12/13(일) — 오성장 12/7 작성 · 숫자는 [metrics.md](metrics.md)
+
+**0순위(세준 확인 필요 — 오하늘·오성장 권한 밖):**
+1. Chrome 인스타를 @orielfoundation 으로, Chrome 페북을 오리엘 페이지 관리 계정(Aquila Coin)으로 다시 로그인. 지난주 인스타 새 게시 0회(@lifejunjun·로그아웃으로 8회+ 건너뜀), 12/7 아침은 페북도 로그아웃. 공개 전환은 됐는데 올라간 게 없어 실험이 2주째 판정 불가.
+2. 사이트 측정: orielfoundation.org 에는 분석 스크립트가 안 붙는다(`scripts/build.mjs` 235행이 probe2928-crypto.github.io 호스트에서만 실행). UTM 링크 클릭을 셀 수 없음 → 도메인 조건 수정 여부 세준 결정. Savri 무료체험 종료(통계 12/30까지).
+3. 페북 페이지 소개글에 'Every gift on-chain' 문구가 남아 있음 → SNS 규칙('공개 장부'까지만)과 어긋남. 소개글 수정은 계정 설정이라 세준 몫(제안: "Every gift in view. Not taking donations yet.").
+
+**지난 실험 평가 (CTA: 신청 링크 vs 팔로우만, 11/30~12/6):** 판정 불가 — 인스타에 두 게시물 모두 안 올라감(로그인 계정 문제). 인스타 9개 전부 좋아요 0·댓글 0, 팔로워 0. 링크드인은 '사진 규칙'(11/30) 노출 6·반응 1, 'GivingTuesday'(12/1) 노출 5·반응 1, '장부'(12/2) 노출 2 — 표본이 너무 작아 비교 불가. 배운 것: 실험보다 '실제로 올라가는 경로'가 먼저.
+
+**이번 주 실험 (이월, 변수 하나: 캐러셀 마지막 장 CTA — 12/7 회의 결정 ③과 같음, 세 번째 이월 없음):** 월 캐러셀(회의 결정 ① '10명 중 9명') = 기존 CTA / 금 캐러셀 = 팔로우 CTA만("팔로우하면 날짜가 정해지는 날 가장 먼저 보여요", 링크 없음). 장 수 5·4:5·19:13·해시태그 5개·사진 없는 브랜드 카드는 똑같이. 지표: 게시 후 48시간 인스타 팔로워 증가·저장(인사이트). 인스타가 또 막히면 페북 같은 날 같은 카드로 '48시간 페이지 팔로우·반응'을 대신 기록하고 '인스타 판정 불가'라고 적는다.
+
+공통: 인스타(Chrome @orielfoundation일 때만)+페북(+월·수·금 링크드인). 텔레그램 중단. 링크 `https://orielfoundation.org/volunteer/?utm_source=<채널>&utm_medium=social&utm_campaign=<날짜-주제>#apply`. 문구는 사이트 /volunteer/·/about/ 문장과 이미 게시한 문장에서만, 숫자·사례·일정 새로 만들지 않음. 첫 장 훅은 영어 8단어 이하. 캡션 끝 질문 하나 + 검색될 낱말(volunteer Philippines 등)을 캡션 본문에. 해시태그 5개: #volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사.
+
+| 요일 | 주제 | 형식 | 첫 장 훅 | CTA | UTM |
+|---|---|---|---|---|---|
+| 월 12/7 19:13 | **12/7 회의 결정 ①을 따름** — "10명 중 9명. 그 교실을 지키는 건 선생님이에요"(World Bank 2024 91% + 선생님 옆에서 돕기). 오성장 초안(11/30 교실 캐러셀 재사용)은 회의 결정으로 대체 | 캐러셀 5장 + 페북 + 링크드인(회의 결정 ①) | "10명 중 9명" / 9 in 10 | **실험 A(기준값)** 기존 CTA — 회의 결정 ③ | 20261207-… (회의 결정 ①) |
+| 수 12/9 19:13 | 재단 준비 과정: "장부 한 줄은 이렇게 생겼어요" — 12/2 링크드인 글의 약속(기부가 열리면 돈의 움직임마다 무엇에·어느 프로그램·어느 분기, 한국어·영어 한 줄 + 현장 지출은 개인정보 뺀 영수증)을 빈 장부 칸 그림 한 장으로. 금액·항목 예시 숫자는 넣지 않음(빈칸) | 단일 카드(인스타·페북) + 링크드인 텍스트 글(첫 줄 훅, 3문단, 링크 1개, 끝 질문) | "기부 한 건 = 장부 한 줄." / One gift, one line. | 댓글 질문 "어떤 정보가 보이면 믿음이 가세요?" + /follow/ 링크 1개 | 20261209-ledger-line |
+| 금 12/11 19:13 | 봉사·선교: "출발 전에 봉사자가 약속하는 세 가지" — 이미 게시한 문장만: 현지 파트너의 아동보호 규칙을 따름 / 봉사자는 아이와 단둘이 있지 않음 / 사진 찍기 전에 두 번 묻기 | 캐러셀 5장(1 훅 → 2~4 약속 하나씩, '안 하는 것 → 대신 하는 것' 맞대기 → 5 CTA) | "떠나기 전에 먼저 약속해요." / Promises before we pack. | **실험 B** 팔로우만: "팔로우하면 날짜가 정해지는 날 가장 먼저 보여요"(링크 없음) | 20261211-promises |
+
+토 12/12 참여형·일 12/13 돌아보기·아침 카드는 회의 결정·요일별 기본을 따른다. 오하늘은 게시 직후 posted.md에 행 추가, 48시간 뒤 인사이트(도달·저장·팔로우)를 '직접 본 숫자'로 채운다. 다음 실험 후보(이번 주엔 안 바꿈): 게시 시각 19:13 → 평일 낮(Sprout 비영리 기준 화~목 11~16시, 현지 시각).
+
 ### 2026-11-30(월) ~ 12/6(일) — 오성장 11/30 작성 · 숫자는 [metrics.md](metrics.md)
 
 **0순위(세준 확인 필요):** 인스타 @orielfoundation 이 비공개 계정이라 팔로워 0, 게시물 7개가 바깥에 안 보인다. 공개 전환 전까지 아래 게시물은 '쌓아 두기'일 뿐 성장 실험이 아니다. 계정 설정 변경은 오하늘·오성장 권한 밖 → 세준이 직접. 링크드인은 팔로워 1 — 세준 1촌 '팔로우 초대'도 세준 몫.
@@ -57,6 +78,7 @@
 12/1(화) GivingTuesday: 아침 캠페인 별도, 저녁은 감사 한 줄만(텔레그램 중단 → 인스타 스토리·페북, 위 ②-추가).
 
 ## 배운 점
+- 2026-12-07 이번 주 배운 점(오성장 주간): ① 0팔로워 계정의 발견은 릴스(비팔로워 도달)와 콜랩 게시물(한 게시물이 두 프로필에 동시 노출, 유명인보다 지역 리더·작은 계정), 참여는 캐러셀(첫 장 훅 8단어 이하) — 권장 리듬 주 피드 2·캐러셀 1·스토리 2~3·릴스 1([RallyUp Instagram for Nonprofits](https://rallyup.com/blog/instagram-for-nonprofits/), [Metricool 0에서 키우기](https://metricool.com/how-to-grow-your-instagram-following-from-zero/) — 몰아 올리고 사라지기 금지, 캡션에 검색 낱말). ② 비영리 최적 시간은 화~목 11~16시(현지 시각), 주말·일요일 최저 — 큰 계정 기준이라 우리에겐 가설([Sprout Social 2026](https://sproutsocial.com/best-times-to-post/instagram-nonprofit)). ③ 연말 글은 '고요한 한 문장 훅 → 출처 있는 숫자 하나 → 한 사람 이야기 → 버튼 하나'(Room to Read [End-of-year giving](https://www.roomtoread.org/the-latest/end-of-year-giving/), 2025-12판), Yellow Boat는 아이 대신 교사·마을을 주인공으로 한 인물·장소 기사([Newsroom](https://yellowboat.org/about-us/newsroom) — 최근 글이 5월·7월로 멈춘 건 반면교사). 우리는 기부 버튼 대신 팔로우·신청, 사람 이야기는 실제 확인된 어른만. 문구·사진은 베끼지 않음.
 - 2026-12-07 회의: 교육 숫자는 '문제 숫자 1개'로 열고([Room to Read 2026 팩트시트](https://www.roomtoread.org/media/nrjd1utt/rtr_2026_global_factsheet.pdf)), 비율은 'N명 중 1명'처럼 사람 단위로([Family Action Toy Appeal 2026](https://www.justgiving.com/campaign/familyactiontoyappeal2026)), 출처는 같은 장에, 화면의 주어는 아이 대신 선생님([Gokongwei Brothers Foundation 읽기 툴킷](https://www.jgsummit.com.ph/impact/gokongwei-brothers-foundation-expands-literacy-support-in-deped-schools-20260401)). 반면교사: 출처 없는 숫자 과다, 9월 캠페인 문구 12월까지 방치([RtR Make Room](https://www.roomtoread.org/make-room/) — 방치 6번째), 같은 캠페인 두 페이지가 상태를 다르게 말함(Family Action). 문구·사진은 베끼지 않음.
 - 2026-12-05 회의: 참여형은 '누가 왜 골랐는지' 붙은 보기에서 하나 고르기(World Vision [2026 선물 카탈로그](https://www.webull.com/news/15576648978727936) 큐레이션), 항목마다 '누가·언제·어떻게' 한 줄 조건 목록(CAF [5 Ways](https://cafdn.org/stories/5-ways-you-can-support-children-this-holiday-season/) — 봉사 나이·보호자 동의 명시), 사진 대신 그림·카드로 아이 노출 없이(UNICEF PH [Art, Heart, and Hope](https://www.unicef.org/philippines/press-releases/art-heart-and-hope)). 반면교사: 합성 아이 이야기·슬픈 아이 이미지(Action for Children [Secret Santa](https://www.actionforchildren.org.uk/support-us/secret-santa-christmas-appeal/)), 게시일·본문 날짜 불일치와 지난 시즌 페이지 방치(UNICEF PH 2025판), 배너 재사용·출처 없는 숫자·링크 10개(CAF). 문구·사진은 베끼지 않음.
 - 2026-12-03 회의: '증명서 대신 좌표'처럼 증거를 한 문장·한 이미지로 고정(charity: water [The perfect gift](https://www.charitywater.org/)), 숫자엔 출처 기관을 같이(Pencils of Promise — 단 'Last updated 12/03/2025'·2025 갈라 배너 방치는 반면교사 4번째), 어른이 주인공·아이는 나이까지만·법적 상태는 페이지에 그대로(Save the Children PH [Our Stories](https://www.savethechildren.org.ph/our-work/our-stories/)), 봉사 회고는 1인칭+소제목=생각 하나+짧은 목록(SERVE [Reflections from Nicola](https://serve.ie/reflections-from-nicola/)). 문구·사진은 베끼지 않음.
