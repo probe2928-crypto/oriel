@@ -1,3 +1,5 @@
+> 🔧 2026-12-08 브라우저 규칙: Claude in Chrome에 브라우저가 2개 이상 연결돼 '선택된 브라우저 없음'이 나오면 건너뛰지 말고 `list_connected_browsers` → **onThisComputer: true 인 브라우저(현재 'Browser 2')**를 `select_browser`로 골라서 진행. 이 브라우저의 페북은 Oriel 페이지(Aquila Coin 계정)로 로그인돼 있음(12/8 19:3x 확인).
+
 > ⏸ 텔레그램 일시 중단 (세준 2026-11-29): 구독자 1명이라 당분간 텔레그램(@oriel_foundation)에는 게시하지 않는다. 인스타·페북·링크드인에 집중. 다시 시작하라는 지시가 있을 때까지 건너뛰고 기록도 생략.
 
 # 오리엘 SNS 홍보 키트
