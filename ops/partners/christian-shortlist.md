@@ -1,3 +1,5 @@
+> ⏸ 2026-12-08 세준 결정: FEED 통화 완료. 당분간 협력 단체 찾기·연락은 멈춤 — 세준이 아는 교회에 선교헌금으로 돕는 방향을 나중에 정함. 새 메일 발송 금지, 답장이 오면 세준에게 전달만.
+
 # Christian partner shortlist (updated 2026-11-25)
 
 Rule: partner only with organisations founded on Christian principles.
