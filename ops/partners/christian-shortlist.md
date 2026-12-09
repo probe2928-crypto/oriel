@@ -46,6 +46,7 @@ Filter: hosts short-term teams · written child protection policy · education /
 | 2026-12-02 (check) | All three | Gmail inbox | Still no replies, no bounces (each thread has only our sent message). Nothing sent, no drafts. Final 1-2 recommendation pending replies. Fallback check: 2026-12-16. |
 | 2026-12-04 (check) | All three | Gmail inbox (incl. trash, other addresses at apnaz.org/nazarene.org/fcfthailand.org) | Still no replies, no bounces (each thread has only our sent message). Nothing sent, no drafts. Final 1-2 recommendation pending replies. Fallback check: 2026-12-16. |
 | 2026-12-07 (check) | All three | Gmail inbox (incl. trash, bounces, apnaz.org/nazarene.org/fcfthailand.org) | Still no replies, no bounces (each thread has only our sent message). Nothing sent, no drafts. Final 1-2 recommendation pending replies. Fallback check: 2026-12-16. |
+| 2026-12-09 (check) | All three | Gmail inbox (from/to all three, apnaz.org/nazarene.org/fcfthailand.org, bounces) | Still no replies, no bounces (each thread has only our sent message). Nothing sent, no drafts. Outreach paused per Sejun 2026-12-08: no new emails (incl. 12-16 fallback); only forward replies if they arrive. |
 
 ## Standing rules for the partnership staff (오리온) — updated 2026-11-25 by Sejun
 - FOCUS: Oriel will work with only 1-2 Christian partners and help them steadily over the long term. Depth over breadth.
