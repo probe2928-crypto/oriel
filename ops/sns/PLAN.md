@@ -16,24 +16,25 @@
 
 > ⚠️ 인스타 게시는 Claude in Chrome(@orielfoundation)에서. 내장 브라우저 인스타는 @lifejunjun이라 쓰지 않음 — marketing/sns-kit/README.md 참고.
 
-## 오늘 회의 결정 (2026-12-08)
+## 오늘 회의 결정 (2026-12-09)
 
-> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'·'다음 주' 표보다 우선). 근거·분석·채널별 전문은 [meetings/2026-12-08.md](meetings/2026-12-08.md) — **이번 결정은 12/8(화) 저녁 + 12/9(수) 아침.** 12/9 저녁은 아래 '다음 주' 표(오성장) '장부 한 줄'을 따른다.
-> ⚠️ 12/7 저녁·12/8 아침: Claude in Chrome에 맥 Chrome 2개(Browser 1·2)가 연결돼 있고 선택된 브라우저가 없어 인스타·페북 건너뜀. **무인 실행에서 브라우저 임의 선택·로그인 시도·계정 전환 금지** — 쓸 수 없으면 건너뛰고 posted.md에 기록. 내장 브라우저 인스타(@lifejunjun)는 쓰지 않음.
-> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 지어낸 숫자·사례·일정, 파트너 이름·'협의 중', 아이 얼굴·이름·실루엣·장면, 크립토·블록체인·온체인('공개 기록/장부'까지만), 봉사 날짜·지역. 텔레그램 중단. 게시 직후 posted.md에 행 추가. 게시 전 링크를 한 번씩 열어 확인.
+> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'·'다음 주' 표보다 우선). 근거·분석·채널별 전문(페북 본문·링크드인 전문)은 [meetings/2026-12-09.md](meetings/2026-12-09.md) — **이번 결정은 12/9(수) 저녁 + 12/10(목) 아침.**
+> 게시 경로: 위 12/9 세준 메모대로 윈도우 데스크톱 Chrome('Browser 2' 계열, onThisComputer 확인). 브라우저가 여러 개라 무인 실행에서 고를 수 없으면 건너뛰고 posted.md에 기록. 내장 브라우저 인스타(@lifejunjun)는 쓰지 않음. 링크드인은 기존처럼 회사 페이지(이미지 첨부가 막히면 링크 미리보기로 대신).
+> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 지갑·암호화폐·블록체인·온체인('공개 장부'까지만), 금액·예시 숫자, 파트너 이름·'찾는 중'·'협의 중', 봉사 날짜·지역, 아이 얼굴·이름·실루엣·장면. 텔레그램 중단. 게시 직후 posted.md에 행 추가. 게시 전 링크를 한 번씩 열어 확인.
 
-### ① 12/8(화) 저녁 19:13 — "우리가 찾는 첫 파트너" (화=파트너·현지 단체, '실험 아님')
-- 근거: 사이트 /partners/ '이런 곳을 찾습니다' 4줄·진행 순서 6단계(`scripts/build.mjs` PARTNERS.ko). 우리는 아직 파트너가 없으므로 '함께한다'가 아니라 '찾는다'.
-- **인스타 캐러셀 6장**(4:5 브랜드 카드, 글자만, 2~5장 작은 번호 ①~④): 1 "우리가 찾는 첫 파트너" / Who we're looking for first → 2 "① 이미 마을 아이들과 일하고 있는 곳. 현지 사람들이 이끄는 곳." / Already there. Led by local people. → 3 "② 아동보호 정책이 글로 있는 곳. 없다면 함께 만들 마음이 있는 곳." / A written safeguarding policy, or the will to write one. → 4 "③ 현지에 등록됐거나, 등록된 단체의 지원을 받는 곳." / Registered locally, or hosted by someone who is. → 5 "④ 영수증과 결과를, 잘 안 된 것까지 공개하는 데 동의하는 곳." / Open about receipts and results, misses included. → 6 "이런 곳을 아시면 소개해 주세요" / Know one? Introduce us. + 작게 "orielfoundation.org/partners · 설립 준비 중 · 기부는 아직 받지 않아요". 캡션 첫 줄 "Who will Oriel work with first? Not a big name. Someone who is already there. 🪟" + 영어·한국어 줄(회의록) + 해시태그 5개 + 링크 글자 utm instagram 20261208-partner-look.
-- **페북**: 1장(ko) + 한국어 편지형 300~450자(기준 4가지 → 일부러 천천히: 소개·화상 미팅/서류·방문·작은 프로그램·단계별 지원·분기 보고 → 기부 안 받음) + 질문 "여러분이 어떤 단체를 믿게 됐을 때, 무엇을 보고였나요? 한 줄로 들려주세요." + `https://orielfoundation.org/ko/partners/?utm_source=facebook&utm_medium=social&utm_campaign=20261208-partner-look` + 영어 1줄. 전문은 회의록.
-- 링크드인 없음(화), 텔레그램 중단, X 없음.
+### ① 12/9(수) 저녁 19:13 — "기부 한 건 = 장부 한 줄" (수=재단 준비 과정, '실험 아님')
+- 근거: 사이트 TRANS.ko '기부가 열리면'(지출마다 받은 파트너·용도·영수증 / 카드·계좌도 같은 장부·분기 합계 / 분기 한·영 보고) + '지금'(기부 아직 안 받음) + 12/2 링크드인 글.
+- **인스타 단일 카드**(4:5 브랜드 카드, 사진 없음): 위 크게 "기부 한 건 = 장부 한 줄." / 작게 "One gift, one line." → 가운데 **빈 표 한 줄, 칸 이름만**: 날짜 Date / 무엇에 What for / 어느 프로그램 Programme / 받은 파트너 Paid to / 영수증 Receipt (칸 안은 비움, 예시 숫자 금지) → 아래 작게 "기부가 열리면 이 칸을 채워요 · 설립 준비 중 · 기부는 아직 받지 않아요". 캡션 첫 줄 "One gift, one line. We drew the empty row before we accept a single gift. 🪟" + 영어·한국어 줄(회의록) + 해시태그 5개(#volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사) + 링크 글자 `https://orielfoundation.org/follow/?utm_source=instagram&utm_medium=social&utm_campaign=20261209-ledger-line`.
+- **페북**: 같은 카드(ko) + 한국어 편지형 300~450자(첫 줄 "수요일 저녁이에요. 오늘은 아직 비어 있는 표 한 줄을 보여 드릴게요." → 장부 한 줄에 들어갈 것 → "칸이 비어 있는 건 아직 한 푼도 받지 않았기 때문") + 질문 "단체에 기부할 때, 어떤 정보가 보이면 믿음이 가세요? 한 줄로 들려주세요." + `https://orielfoundation.org/ko/follow/?utm_source=facebook&utm_medium=social&utm_campaign=20261209-ledger-line` + 영어 1줄. 전문은 회의록.
+- **링크드인 회사 페이지**(영어 1,000~1,300자): 훅 "Most organisations design their financial report after the money arrives. We drew the empty row first." → 준비 중·기부 안 받음 → 한 줄의 5칸 목록 + 분기 합계·한영 보고 → 배운 점(다른 재단 보고 형식 3가지, 이름 없이 / 약점은 날짜) → 질문 "When you give, what is the one piece of information that makes you trust where the money went?" → 링크 `https://orielfoundation.org/follow/?utm_source=linkedin&utm_medium=social&utm_campaign=20261209-ledger-line` + 해시태그 #Nonprofit #Transparency #Accountability #Volunteering. 이미지 = 같은 카드 영어판. 세준 개인 퍼가기는 세준 본인 몫.
+- 텔레그램 중단, X 없음.
 
-### ② 12/9(수) 아침 08:23 — 한 줄 원칙 카드 "신뢰가 먼저, 돈은 그다음." (수=재단 준비 과정)
-- 인스타('실험 아님')·페북, 쓸 수 있는 채널만. 4:5 카드 1장: 가운데 "신뢰가 먼저, 돈은 그다음." / 아래 작게 "Trust first, money second. · 설립 준비 중".
-- 인스타 캡션 첫 줄 "Trust first, money second. That's why we move slowly on purpose. 🪟" + 한국어 "파트너가 되는 길은 소개 → 미팅 → 방문 → 작은 계획 하나 순서예요. 돈은 그다음에, 단계별로." + 해시태그 5개. 페북: 같은 카드 + 2~3줄('어제 이야기한 첫 파트너 기준…'은 12/8 저녁 페북이 실제 게시됐을 때만) + 질문 "처음 만난 사람을 믿게 되기까지, 여러분은 얼마나 걸리세요?" + `https://orielfoundation.org/ko/partners/?utm_source=facebook&utm_medium=social&utm_campaign=20261209-trust-first`. 금액·파트너 이름 금지.
+### ② 12/10(목) 아침 08:23 — 한 줄 카드 "경험은 필요 없어요." (목=봉사자 안내)
+- 인스타('실험 아님')·페북, 쓸 수 있는 채널만. 4:5 카드 1장: 크게 "경험은 필요 없어요." / 그 아래 "선생님, 학생, 부모, 간호사, 기술자." / 맨 아래 작게 "No experience needed. · 설립 준비 중". 근거: 사이트 /volunteer/ '누가 갈 수 있나요'.
+- 인스타 캡션 첫 줄 "No experience needed. Teachers, students, parents, nurses, builders — all welcome. 🪟" + 한국어 "필리핀 5일 봉사, 경험 없어도 괜찮아요. 비용·나이·준비물은 일정이 확정될 때 함께 알려 드릴게요." + 해시태그 5개 + 링크 글자 `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261210-who-can-come#apply`. 페북: 같은 카드(ko) + 2~3줄(현지 선생님 옆 읽기 시간·함께 밥·교실 정리) + 질문 "여러분이라면 어떤 일로 함께하고 싶으세요?" + `https://orielfoundation.org/ko/volunteer/?utm_source=facebook&utm_medium=social&utm_campaign=20261210-who-can-come#apply`. 날짜·지역·비용 숫자 금지.
 
-### ③ 이번 주 실험 (CTA: 캐러셀 마지막 장) — 진행 상황
-- 기준값 12/7(월) 캐러셀이 인스타에 **미게시**(Chrome 브라우저 미선택) → 12/9 회의에서 '판정 불가'로 닫고 형식 재검토(세 번째 이월 없음). 재검토 방향: Chrome 브라우저가 정해지고 인스타 테스트 게시 1회가 실제로 올라간 뒤에만 새 실험 시작. 12/11(금) 팔로우 CTA 캐러셀은 콘텐츠로 준비하되 실험값으로 세지 않음(12/9 확정).
+### ③ 이번 주 실험 — 진행 상황
+- CTA 실험(신청 링크 vs 팔로우만)은 12/9 회의에서 **'판정 불가'로 닫음**(세 번째 이월 없음). 새 실험은 인스타 테스트 게시 1회가 실제로 올라간 뒤에만 시작. 그 전까지는 회차마다 '어느 브라우저·어느 채널이 실제로 올라갔는지'를 posted.md에 기록. 12/11(금) '떠나기 전에 먼저 약속해요' 캐러셀은 콘텐츠로만 준비(실험값 아님).
 
 ---
 
@@ -84,6 +85,7 @@
 12/1(화) GivingTuesday: 아침 캠페인 별도, 저녁은 감사 한 줄만(텔레그램 중단 → 인스타 스토리·페북, 위 ②-추가).
 
 ## 배운 점
+- 2026-12-09 회의: 투명성은 ① 약속 한 줄+증거([charity: water About](https://www.charitywater.org/about) — 100%·사진·GPS) ② '들어온 곳/나간 곳' 두 칸([Save the Children PH 2025 연차보고](https://www.savethechildren.org.ph/__resources/webdata/file/downloadables/2363_Save_the_Children_Philippines_2025_Annual_Report.pdf)) ③ 연도별로 쌓이는 문서 목록([Children Inc. Accountability](https://childrenincorporated.org/accountability/))으로 보여 준다. 숫자는 '몇 곳·몇 건' 세는 단위로([Global Fund for Children 2024–25](https://globalfundforchildren.org/2024-2025-annual-report/)). 반면교사: 날짜 없는 이야기 목록(SC PH), 비율 합 99%·2024 봄에서 멈춘 보고서 목록(Children Inc., 방치 9번째), 영국판 이사회 소개 어긋남(charity: water UK), 12월에 최신 글이 7월([Yellow Boat Newsroom](https://yellowboat.org/about-us/newsroom)). 우리는 돈이 없으니 '칸 모양'만 빈칸으로 먼저, 날짜는 늘 적기. 문구·사진은 베끼지 않음.
 - 2026-12-08 pm: 파트너 기준 글은 '단계=소제목 + 단계마다 실제 질문 2~3개'가 읽힘([Social Income — How We Select Our Partner Organizations](https://socialincome.org/en/ch/journal/how-we-select-our-partner-organizations), 2026-05, 이름 없이 국가별 '새 파트너 받는 중' 상태 표시), 반면 기준을 산문 한 문단에 넣고 파트너 44곳 이름만 나열하면 무엇을 보는지 흐려짐([Room to Read — Partners in progress](https://roomtoread.org/the-latest/partners-in-progress), 2025-04, 제목 3가지·단체명 표기 불일치). 오늘 캐러셀 '장당 기준 하나' 6장과 같은 방향. 반면교사: 수정일과 본문 'Updated' 날짜 불일치(Social Income, 9번째). 문구·사진은 베끼지 않음.
 - 2026-12-08 회의: 파트너 소개는 '조건 한 줄'([Pencils of Promise Our Work](https://pencilsofpromise.org/our-work) — 공동체가 사업비 최대 20%를 노동·자재로)과 '누구와·몇 명·무엇' 한 줄씩([Inquirer — GBF 교사 과정](https://newsinfo.inquirer.net/2316846/boosting-class-mastery-for-career-advancement))이 신뢰를 만들고, 파트너 10여 곳 나열·같은 문단 반복([Manila Bulletin — SM Foundation](https://mb.com.ph/2025/12/23/building-pathways-for-communities-through-partnerships))은 소음. 보고엔 '어려움과 대응' 칸 고정, 인용엔 '(이름 비공개)'([Gawad Kalinga GlobalGiving 보고](https://www.globalgiving.org/projects/care-kitchen-kusina-ng-kalinga/reports/)). 반면교사: PoP '2025 갈라' 배너 방치(8번째), 기사 날짜 불일치. 우리는 파트너가 없으니 '이런 곳을 찾는다'로만. 문구·사진은 베끼지 않음.
 - 2026-12-07 pm: 교육 글의 주인공을 '아이를 돕는 어른 한 명'으로 세우는 제목형(World Vision PH [A mother volunteers to help young children who cannot read](https://www.worldvision.org.ph/?p=159072)·[Brigada Pagbasa](https://www.worldvision.org.ph/world-vision-deped-and-rotary-club-of-new-manila-east-unite-to-strengthen-early-reading-through-brigada-pagbasa/) 읽기 자원봉사) — 오늘 '10명 중 9명 → 선생님' 캐러셀과 같은 방향, 다음 봉사자 안내 글은 '읽기 시간 옆자리 어른' 한 명 시점으로. 링크드인은 이미지 첨부가 막히면 링크 미리보기 카드로 대신(오늘 실제로 그렇게 게시). 문구·사진은 베끼지 않음.
