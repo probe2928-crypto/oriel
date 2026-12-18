@@ -16,27 +16,29 @@
 
 > ⚠️ 인스타 게시는 Claude in Chrome(@orielfoundation)에서. 내장 브라우저 인스타는 @lifejunjun이라 쓰지 않음 — marketing/sns-kit/README.md 참고.
 
-## 오늘 회의 결정 (2026-12-11)
+## 오늘 회의 결정 (2026-12-18)
 
-> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'·'다음 주' 표보다 우선). 근거·분석·채널별 전문(페북 본문·링크드인 전문)은 [meetings/2026-12-11.md](meetings/2026-12-11.md) — **이번 결정은 12/11(금) 저녁 + 12/12(토) 아침.** (12/10은 회의·게시 기록 없음, 지난 카드는 다시 올리지 않음)
+> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'·'다음 주' 표보다 우선). 근거·분석·채널별 전문(인스타 캡션·페북 본문·링크드인 전문)은 [meetings/2026-12-18.md](meetings/2026-12-18.md) — **이번 결정은 ② 12/19(토) 아침 + ① 12/19(토) 저녁.** 회의가 23:3x KST에 열렸고, 12/18 저녁 회차는 이미 실행돼 12/11분 '떠나기 전에 먼저 약속해요' 캐러셀(marketing/instagram/2026-12-18-pm/)을 준비만 하고 건너뜀 — 그 캐러셀은 날짜에 묶이지 않으니 **예비분**으로 두고, 브라우저가 풀린 날 비는 회차에 먼저 쓴다.
 > 게시 경로: 12/9 세준 메모대로 윈도우 데스크톱 Chrome. 브라우저가 여러 개라 무인 실행에서 고를 수 없으면 건너뛰고 posted.md에 기록. 내장 브라우저 인스타(@lifejunjun)는 쓰지 않음. 링크드인은 회사 페이지(이미지 첨부가 막히면 링크 미리보기).
-> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 크립토 관련 말, 단체 이름·'찾는 중'·'협의 중', 출발 전 교육·서약·신원조회 등 미정 절차, 날짜·지역·비용 숫자, 아이 얼굴·이름·실루엣. 텔레그램 중단. 게시 직후 posted.md에 행 추가. 게시 전 링크를 한 번씩 열어 확인.
+> ⚠️ 12/11 저녁~12/18 posted.md 기록이 한 줄도 없음(게시·건너뜀 모두). **게시하든 건너뛰든 회차마다 posted.md에 한 줄은 반드시.**
+> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 크립토 관련 말, 단체 이름·'찾는 중'·'협의 중', 예상 날짜·지역·비용 숫자, 출발 전 교육·서약·신원조회 등 미정 절차, 다른 재단 이름, 아이 얼굴·이름·실루엣, '크리스마스 D-○' 같은 날짜 묶인 말. 텔레그램 중단. 게시 전 링크를 한 번씩 열어 확인.
 
-### ① 12/11(금) 저녁 19:13 — "떠나기 전에 먼저 약속해요." (금=봉사·선교, '실험 아님')
-- 근거(이미 있는 문장만): 사이트 /volunteer/ 현지 봉사 단체의 아동보호 규칙·보육원 방문 안 함·아이와 단둘이 있지 않음 / 칼럼 '두 번 묻겠습니다'(보호자 서면 동의 + 아이 본인 동의).
-- **인스타 캐러셀 5장**(4:5 브랜드 카드, 사진 없음): 1 "떠나기 전에 먼저 약속해요." / Promises before we pack. → 2 안 해요 "우리 마음대로 정하기" → "현지 봉사 단체의 아동보호 규칙을 따라요." / Their rules, not ours. → 3 안 해요 "보육원 방문 · 아이와 단둘이" → "봉사자는 아이와 단둘이 있지 않아요." / Never alone with a child. → 4 안 해요 "묻지 않고 찍기" → "사진 전에 두 번 물어요. 보호자에게, 그리고 아이에게." / We ask twice. → 5 "팔로우하면 날짜가 정해지는 날 가장 먼저 보여요." / Follow for the dates. · 설립 준비 중 · 기부는 아직 받지 않아요(링크 없음).
-- 캡션 첫 줄 "Three promises we make before we pack — for a five-day volunteer trip to the Philippines. 🪟" + 영어 번호 3줄 + 한국어 3줄(끝 질문 "하나 더 보탠다면 어떤 약속일까요?") + 해시태그 5개 #volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사 + 링크 글자 `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261211-promises`. 전문은 회의록.
-- **페북**: 캐러셀 1·3장(ko) + 한국어 편지형(첫 줄 "금요일 저녁이에요. 오늘은 짐보다 먼저 챙기는 것 이야기를 해 볼게요." → 약속 셋 → 질문 "어떤 약속을 하나 더 보태고 싶으세요?") + `https://orielfoundation.org/ko/volunteer/?utm_source=facebook&utm_medium=social&utm_campaign=20261211-promises` + 영어 1줄. 전문은 회의록.
-- **링크드인 회사 페이지**(영어 약 1,000~1,200자): 훅 "Five days is short. That is exactly why we wrote the rules first." → 준비 중·기부 안 받음 → 약속 3개 목록 → 배운 점 "규칙이 두 문서에 있으면 어긋난다 → 우리 규칙은 날짜 적힌 한 페이지에만" → 질문 "what is the one rule you wish every volunteer had agreed to before departure?" → `https://orielfoundation.org/volunteer/?utm_source=linkedin&utm_medium=social&utm_campaign=20261211-promises` + #Volunteering #ChildSafeguarding #Nonprofit #Philippines. 이미지 = 캐러셀 1장 영어판(막히면 링크 미리보기). 세준 개인 퍼가기는 세준 몫.
+### ① 12/19(토) 저녁 19:13 — "아직 빈칸이 있는 모집 공고예요." (금요일 봉사 주제 이월, '실험 아님')
+- **언제:** 12/19(토) 19:13 인스타·페북만(페북 첫 줄은 '토요일 저녁이에요. 오늘은 조금 이상한 공고 하나를 보여 드릴게요…'로). 링크드인 글은 토요일이라 **12/21(월) 19:13**으로 이월(월요일 '아이들·교육' 대신 1회만).
+- 근거(이미 있는 문장만): 사이트 /volunteer/ 5일·필리핀·현지 봉사 단체와 함께·그 단체의 아동보호 규칙·보육원 방문 안 함·아이와 단둘이 있지 않음 / 기부 안 받음 / 사진 전에 두 번 묻기.
+- **인스타 캐러셀 5장**(4:5 브랜드 카드, 사진 없음, 공고 양식 칸 테두리, ✓ 검정 체크·○ 빈 동그라미): 1 머리 "봉사 모집 공고 · 필리핀" / "아직 빈칸이 있는 공고예요." / A volunteer notice — with blanks, for now. / "날짜 : ○ ______" → 2 ✓ 기간 5일 · ✓ 나라 필리핀 · ✓ 함께 현지 봉사 단체, 그 단체의 아동보호 규칙대로 → 3 ✓ 아이와 단둘이 있지 않아요 · ✓ 보육원 방문 안 해요 · ✓ 사진 전에 두 번 물어요 → 4 ○ 날짜 · ○ 지역 · ○ 비용 · ○ 하는 일(자세히) / "정해지는 대로 여기서 먼저." → 5 "공고가 끝나면 '마감'이라고 적어 둘게요." / 팔로우하면 빈칸이 채워지는 날 보여요 · Follow for the dates · 설립 준비 중 · 기부는 아직 받지 않아요(링크 없음).
+- 캡션 첫 줄 "A volunteer notice with blanks — five days in the Philippines, dates still open. 🪟" + 영어 ✓/○ 3줄 + 한국어 3줄(끝 질문 "어떤 칸이 제일 궁금하세요?") + 해시태그 5개 #volunteer #Philippines #OrielFoundation #해외봉사 #필리핀봉사 + `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261218-blank-notice`. 전문은 회의록.
+- **페북**: 캐러셀 1·4장(ko) + 한국어 편지형(첫 줄 "토요일 저녁이에요. 오늘은 조금 이상한 공고 하나를 보여 드릴게요. 빈칸이 있는 모집 공고예요." → 정해진 것 → 아직인 것 → "모집이 끝나면, 끝났다고 분명히 적어 둘게요" → 질문) + `https://orielfoundation.org/ko/volunteer/?utm_source=facebook&utm_medium=social&utm_campaign=20261218-blank-notice` + 영어 1줄. 전문은 회의록.
+- **링크드인 회사 페이지**(영어 약 1,000~1,200자): 훅 "A volunteer event ended weeks ago. Its sign-up page still says OPEN." → 다른 단체 공고에서 배운 좋은 점 3개(이름 없이) → 시즌 뒤 방치 사례(이름 없이) → 우리 상황(준비 중·기부 안 받음·빈칸) → 약속 2개(공고 제목에 날짜 / 끝나면 '마감') → 질문 "who owns your sign-up pages after the event is over?" → `https://orielfoundation.org/volunteer/?utm_source=linkedin&utm_medium=social&utm_campaign=20261218-blank-notice` + #Volunteering #Nonprofit #Transparency #Philippines. 이미지 = 캐러셀 1장 영어판(막히면 링크 미리보기). 세준 개인 퍼가기는 세준 몫.
 - 텔레그램 중단, X 없음.
 
-### ② 12/12(토) 아침 08:23 — 한 장 카드 "셋 중 하나만 고른다면?" (토=참여형, '실험 아님')
-- 인스타·페북, 4:5 카드 1장, 사진 없음: 크게 "셋 중 하나만 고른다면?" / 번호 목록 "1 현지 단체의 규칙을 따른다 · 2 아이와 단둘이 있지 않는다 · 3 사진 전에 두 번 묻는다" / 작게 "댓글에 숫자 하나 · Pick one: 1, 2 or 3".
-- 인스타 캡션 첫 줄 "Which promise matters most to you? Reply with one number: 1, 2 or 3. 🪟" + 한국어 1~2줄 + 해시태그 5개 + `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261212-pick-one`. 페북: 같은 카드(ko) + 2줄 + `https://orielfoundation.org/ko/volunteer/?utm_source=facebook&utm_medium=social&utm_campaign=20261212-pick-one`.
-- 12/11 저녁이 미게시였으면 '어젯밤/어제 저녁' 줄을 빼고 단독으로 읽히게. 댓글 답은 번호별 건수만 기록(이름 없이), 답장·DM 없음.
+### ② 12/19(토) 아침 08:23 — 한 장 카드 "가장 먼저 알고 싶은 건?" (토=참여형, '실험 아님')
+- 인스타·페북, 4:5 카드 1장, 사진 없음, ① 4장과 같은 공고 양식: 위 작게 "필리핀 5일 봉사 · 아직 정해지지 않은 네 가지" / 크게 "가장 먼저 알고 싶은 건?" / "1 ○ 날짜 · 2 ○ 지역 · 3 ○ 비용 · 4 ○ 하는 일" / 작게 "댓글에 숫자 하나 · Pick one: 1, 2, 3 or 4".
+- 인스타 캡션 첫 줄 "Four blanks in our volunteer notice. Which one do you want filled first? Reply 1, 2, 3 or 4. 🪟" + 한국어 1~2줄 + 해시태그 5개 + `https://orielfoundation.org/volunteer/?utm_source=instagram&utm_medium=social&utm_campaign=20261219-pick-blank`. 페북: 같은 카드(ko) + 2줄 + `https://orielfoundation.org/ko/volunteer/?utm_source=facebook&utm_medium=social&utm_campaign=20261219-pick-blank`.
+- 아침 카드가 저녁 캐러셀보다 먼저 나가므로 '어제' 같은 말 없이 단독으로. 저녁 캐러셀 캡션 끝에 "오늘 아침 카드에 숫자로 답해 주셔도 돼요." 한 줄은 아침 카드가 실제로 올라갔을 때만. 댓글 답은 번호별 건수만 기록(이름 없이), 답장·DM 없음.
 
 ### ③ 이번 주 실험 — 진행 상황
-- CTA 실험은 12/9 '판정 불가'로 닫음. 이번 주는 '게시 경로 확인' 기록만: posted.md 기록상 12/7~ 인스타 새 게시 0회, 페북 12/9 데스크톱 직접 게시 1회, 링크드인 12/7·12/9 게시, 12/10 기록 없음. 새 실험은 인스타 테스트 게시 1회가 실제로 올라간 뒤에만 시작. 일요일(12/13) 돌아보기 후보 = '날짜 있는 진행 기록' 3줄(실제 있었던 일만).
+- 실험 없음(새 실험 조건 = 인스타 실제 게시 1회, 미충족). 12/11 저녁~12/17 기록 없음, 12/18 아침·저녁은 실행됐으나 브라우저 미선택으로 건너뜀(카드만 준비). 다음 회의 후보: 12/24 이브 아침 한 문장 카드, 12/27(일) 한 해 돌아보기(실제 있었던 일만 날짜와 함께).
 
 ---
 
@@ -87,6 +89,7 @@
 12/1(화) GivingTuesday: 아침 캠페인 별도, 저녁은 감사 한 줄만(텔레그램 중단 → 인스타 스토리·페북, 위 ②-추가).
 
 ## 배운 점
+- 2026-12-18 회의: 봉사 공고는 제목에 '장소·요일·날짜·시간'([Gawad Kalinga 2KK Kapatid Session](https://www.ivolunteer.com.ph/time-volunteer/10822)), 시즌 캠페인은 '질문 6개 FAQ + 마감일'([World Vision PH Noche Buena 2026 FAQ](https://www.worldvision.org.ph/noche-buena/faq/)), 모금은 '돈이 어디로 3칸 + 모인 돈/목표'([Blue Dragon Rise for Children of Vietnam](https://us-give.bluedragon.org/fundraisers/rise-for-children-of-vietnam)), 연차보고는 숫자에 '기준일'을 붙임([Room to Read 2025 Annual Report](https://www.roomtoread.org/2025-annual-report/) — 단 같은 페이지 숫자 불일치). 반면교사: 끝난 행사 'OPEN·0 DAYS LEFT·76명 더 필요'(GK [Bayani Challenge](https://www.ivolunteer.com.ph/time-volunteer/10358)), 마감 지난 FAQ·'Spring Sale' 팝업·© 2024(WV PH [크리스마스 후원](https://www.worldvision.org.ph/?p=172946)), 결제 칸 틀 글자 노출(Blue Dragon), 날짜 없는 "It's now 2025"(RtR [Our next chapter](https://roomtoread.org/the-latest/our-next-chapter)) — 방치 13~15번째. GK 공고엔 나이·비용·아동보호 규칙이 없음 → 우리 공고는 규칙 칸을 ✓로 먼저. 우리는 날짜가 없으니 ✓/○ 빈칸 공고로 정직하게, 끝나면 '마감'. 문구·사진은 베끼지 않음.
 - 2026-12-18 pm: 형식은 '약속 3개 캐러셀(안 해요 → 대신 이렇게)'. Compassion Canada 단체 방문 준비 페이지는 아동보호 규칙을 소제목 아래 산문으로만 두고(범죄경력 확인·서약서 서명은 문단 속), 메타데이터 수정일 2019-09-06 그대로([Group trip preparation](https://www.compassion.ca/visit/group-trips/preparation/) — 반면교사 13번째), Compassion US 아동보호 페이지는 날짜 없는 긴 목록(8+4+7개)에 방문자 규칙 없음([Child protection](https://www.compassion.com/about-us/child-protection/)), Yellow Boat 뉴스룸 최신 글은 7/10에서 멈춤([Newsroom](https://yellowboat.org/about-us/newsroom)). 우리는 장당 규칙 1개·3개만·날짜 적힌 한 페이지. 문구·사진은 베끼지 않음.
 - 2026-12-11 회의: 봉사자 규칙은 '한 곳에만·셀 수 있게·안 하는 것+대신 하는 것'으로. Compassion은 규칙을 웹 페이지와 PDF 두 곳에 두어 신청 기한(3개월 필수 vs 8주 권장)·방문 길이가 서로 어긋남([Field Experiences](https://www.compassion.com/get-involved/what-you-need-to-know.htm)·[Visit Guidelines PDF](https://forms.compassion.com/groupvisit/Individual-Visit-Guidelines.pdf) — 반면교사 11번째), 선발·절차는 번호 단계로([Teach for the Philippines 7단계](https://careers-page.com/teach-for-the-philippines/job/Y66355W9) — 단 날짜·마감 없음, 지난 '내년 1월' 문구 방치는 12번째), 세이프가딩은 질문형 FAQ+신고 경로 3줄([Save the Children US](https://savethechildren.org/us/what-we-do/safeguarding-children)), 조건(기간·비용)을 첫 문장에([Child's Dream 봉사 안내](https://www.oneworld365.org/company/childs-dream) — 최소 6개월). 공유 카드가 다른 기사로 걸린 반면교사([ECPAT](https://ecpat.org/story/volunteering-abroad-make-sure-youre-not-putting-children-at-risk)) → 게시 전 링크 미리보기 확인 유지. 우리는 짧은 봉사라 규칙 3개를 날짜 적힌 한 페이지에. 문구·사진은 베끼지 않음.
 - 2026-12-09 pm: 형식은 '빈 표 한 장'(단일 카드). Buffer 2026(4,500만+ 게시물) 기준 인스타 중앙값 참여율 캐러셀 6.9%·단일 이미지 4.4%, 링크드인은 PDF/문서 캐러셀 21.77%·이미지 6.52%·링크 3.81%([Buffer](https://buffer.com/resources/data-best-content-format-social-media/), 2026-03) → 링크드인은 이미지 첨부가 막히는 지금 링크 미리보기라 가장 약한 형식, 다음엔 PDF 문서 캐러셀 업로드 경로를 세준과 확인할 가치. 재무 공개 형식은 '연도별 PDF 목록+월·연·파일 크기 표기'([ChildFund Annual Reports](https://www.childfund.org/annual-reports) — 2018/2019 같은 파일 재사용은 반면교사 10번째)와 '약속 한 줄+증거 카드'([charity: water About](https://www.charitywater.org/about)). 우리 빈 장부 카드도 날짜 칸을 맨 앞에. 문구·사진은 베끼지 않음.
