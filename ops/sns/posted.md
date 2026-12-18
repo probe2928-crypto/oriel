@@ -82,3 +82,7 @@
 | 2026-12-11 | am | telegram · linkedin · x | 텔레그램 일시 중단(세준 11/29, PLAN 우선) / 링크드인 아침 없음 / X 계정 없음 | - |
 | 2026-12-18 | am (실행 23:2x KST, 예약 08:23보다 15시간 늦게 실행) | instagram @orielfoundation · facebook Oriel 페이지 | ⏸ 건너뜀: Claude in Chrome에 **브라우저 2개(Browser 1 macOS·Browser 2 Windows) 연결, 이 세션에 선택된 브라우저 없음** → 무인 실행이라 임의 선택 안 함(PLAN 12/9 메모). 내장 브라우저 인스타는 @lifejunjun이라 안 씀. PLAN '오늘 회의 결정'은 12/11분이라 지시 없음 → 기본 순환 ② '오늘의 사실' 카드 "150만+"(UNICEF Philippines, 10~19세 학교 밖 청소년 7%·150만 명 넘게, PSA APIS 2022) 준비됨 — marketing/instagram/2026-12-18-am/01-portrait.jpg·captions.md (utm facebook 20261218-am). 참고: posted.md에 12/11 아침 이후(12/11 저녁~12/17) 기록 없음 | 확인 못 함. DM 확인 못 함 |
 | 2026-12-18 | am | telegram · linkedin · x | 텔레그램 일시 중단(세준 11/29, PLAN 우선) / 링크드인 아침 없음 / X 계정 없음 | - |
+| 2026-12-11 ~ 12-17 | am·pm | 전 채널 | ⏸ 기록 없음: posted.md에 12/11 아침 이후 회차 기록·카드 폴더 없음(12/11 저녁 '약속' 캐러셀 미제작). 12/18 저녁 회차에서 확인 | - |
+| 2026-12-18 | pm (실행 23:2x KST, 예약 19:13보다 늦게 실행) | instagram @orielfoundation · facebook Oriel 페이지 | ⏸ 건너뜀: Claude in Chrome에 **브라우저 2개(Browser 1 macOS·Browser 2 Windows) 연결, 선택된 브라우저 없음** → 무인 실행이라 임의 선택 안 함(PLAN 12/9 메모). 금·봉사: 12/11 회의 결정 ①(미게시분) "떠나기 전에 먼저 약속해요." 캐러셀 5장+링크드인 영어 카드·캡션(빌립보서 2:4 KJV) 준비됨 — marketing/instagram/2026-12-18-pm/ (utm 20261218-promises) | 확인 못 함. DM 확인 못 함 |
+| 2026-12-18 | pm | linkedin Oriel 회사 페이지 | ⏸ 건너뜀: 이번 세션에 내장 브라우저 도구가 연결돼 있지 않음(검색 결과 없음). 글·카드 captions.md에 준비됨 | 확인 못 함 |
+| 2026-12-18 | pm | telegram · x · chainbrief | 텔레그램 일시 중단(세준 11/29) / X 계정 없음 / 체인브리프는 월요일만 | - |
