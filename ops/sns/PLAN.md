@@ -16,29 +16,27 @@
 
 > ⚠️ 인스타 게시는 Claude in Chrome(@orielfoundation)에서. 내장 브라우저 인스타는 @lifejunjun이라 쓰지 않음 — marketing/sns-kit/README.md 참고.
 
-## 오늘 회의 결정 (2026-12-23)
+## 오늘 회의 결정 (2026-12-26)
 
-> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'·'다음 주' 표보다 우선). 근거·분석·채널별 전문(인스타 캡션·페북 본문·링크드인 전문)은 [meetings/2026-12-23.md](meetings/2026-12-23.md) — **이번 결정은 ① 12/23(수) 저녁 + ② 12/24(목) 아침.** 회의 11:2x KST(예약보다 약 18시간 늦게 실행). 12/19 아침·저녁·12/21 링크드인 이월분은 기록·폴더가 없어 미실행 → 예비분(③).
-> 게시 경로: 12/9 세준 메모대로 윈도우 데스크톱 Chrome. 브라우저가 여러 개라 무인 실행에서 고를 수 없으면 건너뛰고 posted.md에 기록. 내장 브라우저 인스타(@lifejunjun)는 쓰지 않음. 링크드인은 회사 페이지(이미지 첨부가 막히면 링크 미리보기).
-> ⚠️ 12/19~12/22 posted.md 기록 없음(12/21 세준 직접 게시 1줄만). **게시하든 건너뛰든 회차마다 posted.md에 한 줄은 반드시.**
-> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 크립토·공개 지갑, 출범 예정 월, '공제 됩니다'로 읽히는 말, 단체 이름·'찾는 중'·'협의 중', 예상 날짜·지역·비용 숫자, 다른 재단 이름, 아이 얼굴·이름·실루엣. 텔레그램 중단. 게시 전 링크를 한 번씩 열어 확인.
+> 오하늘(19:13)·오아침(08:23)은 이 칸을 우선 따른다(아래 '요일별 기본 주제'·'다음 주' 표보다 우선). 근거·분석·채널별 전문(인스타 캡션·페북 본문)은 [meetings/2026-12-26.md](meetings/2026-12-26.md) — **이번 결정은 ① 12/26(토) 저녁 + ② 12/27(일) 아침.** 회의 08:4x KST(예약보다 약 15시간 늦게 실행). 12/23 저녁 '영수증'은 12/25 저녁 회차(12/26 실행)가 링크드인만 게시, 인스타·페북은 예비분 ⓓ. 12/24 성탄 카드는 기한 지나 마감.
+> 게시 경로: 12/9 세준 메모대로 윈도우 데스크톱 Chrome. 브라우저가 여러 개라 무인 실행에서 고를 수 없으면 건너뛰고 posted.md에 기록. 내장 브라우저 인스타(@lifejunjun)는 쓰지 않음. **게시하든 건너뛰든 회차마다 posted.md에 한 줄은 반드시.**
+> 스타일 규칙: marketing/sns-kit/README.md. 금지: 기부 요청, '설립 완료'·'등록 재단', 크립토·공개 지갑, 출범 예정 월, 우리가 특정 운영비 비율을 약속하는 듯한 말, 다른 재단 이름·숫자, 칼럼의 '4만 명 실험' 숫자, 아이 얼굴·이름·실루엣. 텔레그램 중단. 게시 전 링크를 한 번씩 열어 확인.
 
-### ① 12/23(수) 저녁 19:13 — "영수증을 아직 드릴 수 없어요." (수·재단 준비 과정, 칼럼 9호, '실험 아님')
-- **채널:** 인스타 캐러셀 5장 · 페북 · 링크드인 회사 페이지. 12/23 저녁에 못 돌면 날짜에 묶이지 않으니 다음 비는 저녁 회차에 써도 됨(페북 첫 줄 '연말정산 철이에요'는 1월 초까지 유효).
-- 근거(칼럼 9호 문장만): 등록 전 → 인정받는 영수증 불가 → 기부 안 받음 / 약속 4개 ① 제대로 기록 전엔 안 받음·'미리 기부' 없음 ② 어떤 영수증인지·어디서 공제되는지 정확히, 안 되는 공제 암시 안 함 ③ 공식 경로, 한국 승인 시 첫 영수증부터 전자 ④ 영수증 한 장 = 장부 한 줄 / 장부에 돈 기록 없음.
-- **인스타 캐러셀**(4:5, 사진 없음, 영수증 종이 모양 테두리): 1 "영수증을 아직 드릴 수 없어요." / A receipt we cannot give yet. / "그래서 기부도 아직 받지 않아요." → 2 "왜냐하면 · 오리엘은 아직 등록 전이에요. 세무 당국이 인정하는 영수증을 낼 수 없어요." → 3 약속 ①② → 4 약속 ③④ → 5 "지금 장부: 돈 기록 없음 · 기준일 2026-12-23 · 칼럼 9호 전문은 프로필 링크에서 · 설립 준비 중 · 기부는 아직 받지 않아요".
-- 캡션 첫 줄 "We can't give you a receipt yet — so we're not taking gifts yet. 🧾" + 영어 2줄 + 한국어 3줄 + 해시태그 5개 #OrielFoundation #transparency #nonprofit #기부영수증 #비영리. 전문은 회의록.
-- **페북**: 캐러셀 1·4장(ko) + 한국어 편지형(첫 줄 "연말정산 철이에요. 오늘은 저희가 아직 드릴 수 없는 것 이야기를 해 볼게요." → 이유 → 약속 4개 → 질문 "기부하실 때 영수증을 꼭 챙기시는 편인가요?") + `https://orielfoundation.org/ko/columns/2026-12-16-a-receipt-we-cannot-give-yet/?utm_source=facebook&utm_medium=social&utm_campaign=20261223-receipt` + 영어 1줄.
-- **링크드인**(영어 약 1,100자): 훅 "I read four year-end giving pages this week. One of them never mentions a receipt." → 좋은 안내 3가지(이름 없이) → 약한 안내 → 우리 상황 → 약속 4개 번호 → 질문 → `https://orielfoundation.org/columns/2026-12-16-a-receipt-we-cannot-give-yet/?utm_source=linkedin&utm_medium=social&utm_campaign=20261223-receipt` + #Nonprofit #Transparency #Governance #Philanthropy. 이미지 = 캐러셀 1장 영어판. 세준 개인 퍼가기는 세준 몫.
-- 칼럼 링크가 안 열리면 `/columns/`(ko는 `/ko/columns/`) 목록으로 바꾸고 posted.md에 적기.
+### ① 12/26(토) 저녁 19:13 — "운영비, 어디까지 괜찮으세요?" (토·참여형, 칼럼 10호, '실험 아님')
+- **채널:** 인스타 캐러셀 5장 · 페북. 링크드인 없음(토).
+- 근거(칼럼 10호 문장만): 영국 잉글랜드·웨일스 자선위원회 2026-01 조사 최다 답(55%) '모금한 돈 대부분이 대의에 직접' / 포커스 그룹 '10% 안팎 이하' / 아동보호 점검·파트너 방문·감사도 운영비 / 오리엘은 등록 전·기부 안 받음.
+- **인스타 캐러셀**(4:5, 복숭아 #E9CFBB·검정 #161514, 사진·사람 없음, 작은 창틀 아이콘): 1 "운영비, 어디까지 괜찮으세요?" / How much overhead feels okay? → 2 보기 A 0%에 가까울수록 / B 10% 안팎이면 괜찮다 / C 비율보다, 무엇에·누가 냈는지가 궁금하다 → 3 영국 조사 55%·'10% 안팎 이하' + 출처(자선위원회, 2026년 1월) 같은 장 → 4 "아동보호 점검, 파트너 방문, 정직한 감사도 모두 '운영비'예요. 줄이면 비율은 좋아 보이고, 일은 나빠져요." → 5 "댓글로 한 글자: A · B · C" / "저희 답은 내일 아침에" / 설립 준비 중 · 기부는 아직 받지 않아요.
+- 캡션 첫 줄 "How much of a gift can go to running costs before it feels wrong? Pick one: A, B or C. 🪟" + 보기 3줄 + 한국어 3줄 + #OrielFoundation #nonprofit #transparency #비영리 #기부. **링크 없음.** 전문은 회의록.
+- **페북**: 캐러셀 1·2장(ko) + "주말이라 가벼운 질문 하나 드려요…" 편지형(보기 3개 → 조사 한 줄 → 운영비로 잡히는 일 → 댓글 한 글자) + `https://orielfoundation.org/ko/columns/2026-12-23-what-a-window-costs/?utm_source=facebook&utm_medium=social&utm_campaign=20261226-overhead-poll` + 영어 1줄. 링크가 안 열리면 `/ko/columns/`.
 
-### ② 12/24(목) 아침 08:23 — 한 장 카드 "오늘은 부탁 없이, 인사만 드려요." (성탄 인사, '실험 아님')
-- 인스타·페북, 4:5 카드 1장, 사진·사람 그림 없음, 작은 창 아이콘 🪟: "메리 크리스마스." / "오늘은 부탁 없이, 인사만 드려요." / Merry Christmas — no ask today, just hello. / 작게 "오리엘 재단 · 설립 준비 중 · 기부는 아직 받지 않아요".
-- 인스타 캡션 "Merry Christmas from Oriel — no ask today, just hello. 🪟" + 한국어 "메리 크리스마스. 오늘은 부탁 없이 인사만 드려요. 따뜻한 하루 보내세요." + #MerryChristmas #OrielFoundation #메리크리스마스. **링크 없음.** 페북: 같은 카드(ko) + 2줄 + 영어 1줄, 링크 없음.
-- **실행이 12/25(금) 23:59 KST를 넘기면 올리지 말고 건너뛰고 기록.** 12/24 아침을 놓치면 12/24·12/25 저녁 회차가 대신 올려도 됨('아침' 말 없이).
+### ② 12/27(일) 아침 08:23 — 한 장 카드 "어제 질문, 저희 답이에요." (일·가벼운 답장, '실험 아님')
+- 인스타·페북, 4:5 카드 1장(흰 바탕·검정 글자·큰 창틀 테두리, 사진·사람 없음): "저희는 C예요." / "낮은 비율을 약속하는 대신" / ① 운영비도 항목마다 이름 붙여 장부에 한 줄씩 ② 누가 냈는지 밝히기 ③ 아이들을 지키는 비용엔 설명 달기 / 작게 "기준일 2026-12-27 · 장부에 아직 돈 기록 없음 · 설립 준비 중 · 기부는 아직 받지 않아요".
+- **①이 안 올라갔으면** 첫 줄을 "운영비, 저희는 이렇게 말할게요."로, "저희는 C예요." 줄은 빼고 단독판으로. 어제 글 댓글이 실제로 1개 이상일 때만 "답해 주신 분들 고마워요." 한 줄(건수·이름 쓰지 않음).
+- 인스타 캡션 "Our answer is C: instead of promising a low ratio, we'll name every running cost, say who paid it, and explain the costs that protect children. 🪟" + 한국어 2줄 + #OrielFoundation #transparency #비영리, 프로필 링크 `https://orielfoundation.org/columns/2026-12-23-what-a-window-costs/?utm_source=instagram&utm_medium=social&utm_campaign=20261227-overhead-answer`. 페북: 같은 카드(ko) + 2줄 + `/ko/columns/2026-12-23-what-a-window-costs/?utm_source=facebook&utm_medium=social&utm_campaign=20261227-overhead-answer` + 영어 1줄. 12/27 안에 못 돌면 12/28 아침 '어제' 없이 단독판.
 
 ### ③ 이번 주 실험 — 진행 상황
-- 실험 없음(조건 = 인스타 실제 게시 1회, 미충족). 예비분(날짜에 안 묶임, 브라우저가 풀린 날 비는 회차에 먼저): ⓐ 12/18 '떠나기 전에 먼저 약속해요' — 페북은 12/21 게시됨, **인스타만 남음**(marketing/instagram/2026-12-18-pm/) ⓑ '아직 빈칸이 있는 모집 공고' 캐러셀+링크드인 — **12/22 저녁 회차가 준비해 둠(marketing/instagram/2026-12-22-pm/)** ⓒ 12/19 '가장 먼저 알고 싶은 건?' 카드 ⓓ 12/23 ① '영수증' — **링크드인은 12/25 저녁 회차(12/26 실행)에 게시됨, 인스타·페북만 남음**(marketing/instagram/2026-12-25-pm/) — ⓑⓒ 전문은 [meetings/2026-12-18.md](meetings/2026-12-18.md). 다음 회의 후보: 12/27(일) 한 해 돌아보기(실제 있었던 일만 날짜와 함께).
+- 실험 없음(조건 = 인스타 실제 게시 1회, 미충족 — 브라우저 여러 개 연결로 무인 선택 불가). 질문→답 연재는 형식 시도: 게시되면 48시간 뒤 댓글·반응을 posted.md에 직접 본 숫자로.
+- 예비분(날짜에 안 묶임, 브라우저가 풀린 날 비는 회차에 먼저): ⓐ '떠나기 전에 먼저 약속해요' 인스타만(marketing/instagram/2026-12-18-pm/) ⓑ '아직 빈칸이 있는 공고' 캐러셀+링크드인(marketing/instagram/2026-12-22-pm/) ⓒ '가장 먼저 알고 싶은 건?' 카드(미제작, [12/18 회의록](meetings/2026-12-18.md)) ⓓ '영수증을 아직 드릴 수 없어요' — **링크드인은 12/25 저녁 회차(12/26 실행)에 게시됨, 인스타·페북만 남음**(marketing/instagram/2026-12-25-pm/, 1월 초까지). 다음 회의 후보: 12/27(일) 저녁 한 해 돌아보기(실제 있었던 일만 날짜와 함께), 링크드인 '같은 단체, 세 가지 운영비 숫자'.
 
 ---
 
@@ -89,6 +87,7 @@
 12/1(화) GivingTuesday: 아침 캠페인 별도, 저녁은 감사 한 줄만(텔레그램 중단 → 인스타 스토리·페북, 위 ②-추가).
 
 ## 배운 점
+- 2026-12-26 회의: 운영비 안내는 '제목 = 기부자의 질문 + 최대(약속)와 실제(기록)를 나눠 말하기 + 왜 필요한지 소제목'([Compassion — How Much Money Goes to the Child](https://www.compassion.com/blog/how-much-money-goes-to-the-child/), 2026-01), '1단위 안에서 몇 펜스'로 칸을 나누고 애매한 비용에도 이름([StC UK 기부금 사용 FAQ](https://www.savethechildren.org.uk/about-us/faq/donating-faqs/how-save-the-children-uses-your-donation)). 반면교사: 같은 단체 세 페이지가 운영비를 정의·연도 다르게(StC UK·[AU](https://www.savethechildren.org.au/about-us/save-the-childrens-charity-work/how-do-charities-spend-their-money) — 메타 2020 vs 본문 2026-11, 항목 합≠총액), 'Grant Dollars'/'Program' 용어 혼용·지난 '2025-2026 여행 예정'(Compassion), 바깥 기부 플랫폼 프로필 방치('As of February 2024'·지난 모금 진행 중·이름 3가지 — [Every.org Child's Dream](https://www.every.org/childs-dream-association)) — 방치 18~20번째. 우리는 숫자를 약속하지 않고 질문→다음 날 '줄마다 이름' 답 + 기준일, 용어는 '운영비' 하나로 통일. 문구·사진은 베끼지 않음.
 - 2026-12-25 pm(12/26 실행): 형식은 '영수증 종이 캐러셀 — 1장 답 한 문장 + 약속 2개씩 + 마지막 장 기준일'. 세금 영수증 FAQ도 연도 표시가 갈림: Save the Children US는 'Updated: December 2026'+질문 5개로 2026 세법을 반영([Charitable Giving and Tax Benefits](https://www.savethechildren.org/us/about-us/frequently-asked-questions/charitable-donations-tax-laws)), Room to Read는 첫 답이 'Online donations are receipted via email.'(5영업일 안, 질문 14개, 수정일 없음 — [Donations FAQ](https://www.roomtoread.org/about-us/frequently-asked-questions/donations/)), Plan Canada는 영수증 규칙은 분명하나 하단 ©2025·'2025' 실적 그대로(방치 18번째 — [Income Tax Receipt FAQs](https://plancanada.ca/income-tax-receipt)). 링크드인은 이미지 대신 링크 미리보기로 회사 페이지 게시(12/9 이후 첫 글).
 - 2026-12-22 pm(12/23 실행): 형식은 '✓/○ 공고 양식 캐러셀'. 지난 공고 방치는 큰 곳만의 일이 아님 — WWF Philippines Earth Hour 2026 봉사자 공고는 기간 '2026년 1~5월'이 끝났는데 마감 표시 없이 지원 안내 그대로([WWF PH](https://philippines.panda.org/jobs/earth_hour_2026_campaign_volunteers)), iVolunteer 공고는 9/19 행사 뒤에도 'OPEN'과 'Event Done'이 한 화면에 함께([iVolunteer](https://www.ivolunteer.com.ph/time-volunteer/11009)) — 반면교사 16·17번째. 두 곳 다 게시일·비용·나이·아동보호 규칙 칸이 없음 → 우리 공고는 규칙 ✓ 칸을 앞에, 날짜 ○, 끝나면 '마감'. 문구·사진은 베끼지 않음.
 - 2026-12-23 회의: 세금·영수증 안내는 '질문 제목 + 첫 문장이 답'([charity: water 마감 도움말](https://support.charitywater.org/hc/en-us/articles/203449915-What-s-the-deadline-to-get-tax-credit-for-the-current-calendar-year) — 단 2024-05 이후 수정 없음·연도 없음은 방치 16번째), '핵심 3개(최소 금액·한도·영수증 언제)'로 셀 수 있게([World Vision HK](https://www.worldvision.org.hk/en/tax-exemption)), 조건을 단 정직한 세금 문장([UNICEF USA 연말 기부](https://www.unicefusa.org/how-help/donate/end-of-year-giving) — 단 영수증 언급 0), 'Updated + 연도' 표기([Living Water](https://water.cc/usps/)). 반면교사: 12월에도 '2025 Gala 9/25' 배너·실적 숫자 '0'·'Last updated 12/03/2025'([Pencils of Promise](https://pencilsofpromise.org/) — 17번째). 우리는 영수증이 없으니 '못 드리는 이유 + 약속 4개 + 기준일'. 문구·사진은 베끼지 않음.
